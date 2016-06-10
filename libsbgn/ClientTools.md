@@ -1,8 +1,3 @@
----
-title: LibSBGN ClientTools
-permalink: /LibSBGN/ClientTools/
----
-
 Tools using or planning to use LibSBGN:
 
 Editors

@@ -1,8 +1,3 @@
----
-title: Events SBGN-3.5
-permalink: /Events/SBGN-3.5/
----
-
 <span class="headline1">Super-hackathon "standards and ontologies for Systems Biology"</span>
 
 The Okinawa super hackathon aims to gather developers of the various standard formats and ontologies used in the field of Systems Biology, in order to improve their interfacing. The event will be held from **January 28** through **February 2** at the [Okinawa Institute of Science and Technology](http://www.oist.jp/), Japan. It combines both the fifth SBGN meeting and the 3rd annual [BioModels.net](http://biomodels.net) meeting.

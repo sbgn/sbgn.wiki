@@ -1,8 +1,3 @@
----
-title: LibSBGN Exchange Format
-permalink: /LibSBGN/Exchange_Format/
----
-
 The XML implementation of SBGN is known as SBGN-ML.
 
 The current version (namespace **http://sbgn.org/libsbgn/0.2**) covers all three languages (PD, ER and AF). Please refer also to the documentation that is auto-generated from the XSD: <http://libsbgn.sourceforge.net/sbgn.doc/>

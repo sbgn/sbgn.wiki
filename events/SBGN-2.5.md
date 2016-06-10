@@ -1,8 +1,3 @@
----
-title: Events SBGN-2.5
-permalink: /Events/SBGN-2.5/
----
-
 <big>The third SBGN meeting is not exactly a regular workshop, but more of a "Spec-a-thon," where we are inviting a smaller subset of the community to help iron out and prepare a first draft proposed specification for the first draft SBGN.</big> It will be held March 15-17 in Heidelberg, Germany, with local help provided by Ursula Kummer, Ralph Gauges and Sven Sahle.
 
 [right](/image:_Sbgn2.5.jpg "wikilink") The workshop co-organizers are:

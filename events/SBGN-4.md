@@ -1,8 +1,3 @@
----
-title: Events SBGN-4
-permalink: /Events/SBGN-4/
----
-
 The fourth SBGN workshop will be held on <big>October 16 and 17, 2008, in Warnemunde, Germany</big>, at the [Neptun Hotel](http://www.hotel-neptun.de/wEnglisch/index.php). The workshop will be a satellite of the 6th [Conference on Computational Methods in Systems Biology](http://wwwmosi.informatik.uni-rostock.de/cmsb08) (CMSB).
 
 The focus of the presentations and discussions at this meeting will be the development of <big>support for the SBGN Process Diagram Level 1</big> specification, and work towards defining the <big>Entity Relationship Level 1 and Activity Flow Level 1</big> specifications.

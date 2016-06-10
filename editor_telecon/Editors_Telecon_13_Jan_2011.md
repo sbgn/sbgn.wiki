@@ -1,8 +1,3 @@
----
-title: Editors Telecon 13 Jan 2011
-permalink: /Editors_Telecon_13_Jan_2011/
----
-
 Present:
 
 -   Stuart Moodie (SM)

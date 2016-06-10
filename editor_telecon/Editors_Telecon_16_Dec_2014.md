@@ -1,8 +1,3 @@
----
-title: Editors Telecon 16 Dec 2014
-permalink: /Editors_Telecon_16_Dec_2014/
----
-
 Topics
 ------
 

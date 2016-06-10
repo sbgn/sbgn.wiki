@@ -1,8 +1,3 @@
----
-title: LibSBGN MinutesMar2011
-permalink: /LibSBGN/MinutesMar2011/
----
-
 LibSBGN Meeting notes, March 10 2011
 
 Present: Alice, Anatoly, Augustin, Falk, Martijn, Tobias

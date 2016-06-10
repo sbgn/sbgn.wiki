@@ -1,8 +1,3 @@
----
-title: Events SBGN-5
-permalink: /Events/SBGN-5/
----
-
 The fifth SBGN forum (SBGN5) was held on September 2 and 3, 2009, in Menlo Park, California, at [SRI International](http://www.sri.com/). The workshop will take place in parallel of the [10th International Conference on Systems Biology](http://www.icsb-2009.org/) (ICSB 2009).
 
 The annual SBGN Forum meeting is an opportunity for the SBGN community to meet face-to-face and discuss SBGN development. The meeting included presentations of SBGN specifications, implementation of support, as well as focused discussions about SBGN issues and future development.

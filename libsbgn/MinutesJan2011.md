@@ -1,8 +1,3 @@
----
-title: LibSBGN MinutesJan2011
-permalink: /LibSBGN/MinutesJan2011/
----
-
 LibSBGN Meeting notes, 24 January 2011
 
 Present: Alex Pico Akira Funahashi Augustin Luna Alice Vileger Frank Bergmann Huaiyu Mi Martijn van Iersel Tobias Czauderna

@@ -1,8 +1,3 @@
----
-title: Editors Telecon 29 January 2016
-permalink: /Editors_Telecon_29_January_2016/
----
-
 SBGN Editor Call, January 29, 2016
 
 Participants: Alex, Augustin, Huaiyu, Nicolas, Robin

@@ -1,8 +1,3 @@
----
-title: Editors Telecon 13 Jul 2012
-permalink: /Editors_Telecon_13_Jul_2012/
----
-
 Present:
 
 -   Alice Villéger (AV)

@@ -1,8 +1,3 @@
----
-title: Editors Telecon 23 Jan 2013
-permalink: /Editors_Telecon_23_Jan_2013/
----
-
 Present:
 
 -   Tobias Czauderna (TC)

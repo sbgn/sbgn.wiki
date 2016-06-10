@@ -1,8 +1,3 @@
----
-title: Editors Telecon 26 Jan 2012
-permalink: /Editors_Telecon_26_Jan_2012/
----
-
 Present:
 
 -   Nicolas Le Novère (NLN)

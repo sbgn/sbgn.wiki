@@ -1,8 +1,3 @@
----
-title: Events SBGN-9
-permalink: /Events/SBGN-9/
----
-
 SBGN-9 will be held from April 29th to May 2nd, 2013, in [Edinburgh](http://en.wikipedia.org/wiki/Edinburgh), Scotland.
 
 The meeting will be an opportunity for the SBGN community to meet face-to-face and to discuss SBGN development. In particular we want to discuss not only the current SBGN specifications, but also the future development of SBGN. Since it will be dedicated to just SBGN and will take place over 4 days it will be arguably the most important meet we have had since the Okinawa Hackathon in 2008.

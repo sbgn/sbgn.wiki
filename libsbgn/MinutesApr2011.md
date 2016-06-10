@@ -1,8 +1,3 @@
----
-title: LibSBGN MinutesApr2011
-permalink: /LibSBGN/MinutesApr2011/
----
-
 LibSBGN meeting during HARMONY, April 20 2011
 =============================================
 

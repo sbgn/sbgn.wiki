@@ -1,8 +1,3 @@
----
-title: Editors Telecon 10 Nov 2014
-permalink: /Editors_Telecon_10_Nov_2014/
----
-
 Participants:
 
 SBGN Spec release

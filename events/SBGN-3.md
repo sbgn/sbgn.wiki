@@ -1,8 +1,3 @@
----
-title: Events SBGN-3
-permalink: /Events/SBGN-3/
----
-
 <big>The third SBGN meeting will be held on September 30, 2007, in Long Beach, California,</big> at the [Hyatt hotel in Long Beach](http://longbeach.hyatt.com/groupbooking/lgbrlucir2007) in room “Seaview C”. The meeting is being funded by [Japan’s New Energy and Industrial Technology Development Organization](http://www.nedo.go.jp/). The workshop co-organizers are:
 
 -   Hiroaki Kitano (SBI & Sony CSL)

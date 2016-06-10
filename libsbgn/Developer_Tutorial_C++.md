@@ -1,8 +1,3 @@
----
-title: LibSBGN Developer Tutorial C++
-permalink: /LibSBGN/Developer_Tutorial_C++/
----
-
 DISCLAIMER: WORK IN PROGRESS
 ============================
 

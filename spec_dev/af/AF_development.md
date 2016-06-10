@@ -1,8 +1,3 @@
----
-title: AF development
-permalink: /AF_development/
----
-
 [AF node survey](/AF_node "wikilink")
 -------------------------------------
 

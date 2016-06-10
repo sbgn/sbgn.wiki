@@ -1,8 +1,3 @@
----
-title: Events SBGN-5.5
-permalink: /Events/SBGN-5.5/
----
-
 SBGN-5.5 will be held from April 21st to 23rd, 2010, in [Wittenberg](http://en.wikipedia.org/wiki/Wittenberg), Germany, at the [Leucorea](http://www.leucorea.de/).
 
 The meeting will be an opportunity for the SBGN community to meet face-to-face and to discuss SBGN development. The meeting will include presentations of SBGN specifications, implementations of support, as well as focused discussions about SBGN issues and future development.

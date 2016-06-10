@@ -1,8 +1,3 @@
----
-title: LibSBGN SBGN5.5 LibSBGN Minutes
-permalink: /LibSBGN/SBGN5.5_LibSBGN_Minutes/
----
-
 Timeline
 ========
 

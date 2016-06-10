@@ -1,8 +1,3 @@
----
-title: Editors Telecon 24 Mar 2014
-permalink: /Editors_Telecon_24_Mar_2014/
----
-
 Present:
 
 AF spec

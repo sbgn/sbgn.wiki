@@ -1,8 +1,3 @@
----
-title: LibSBGN ValidationEntryPage
-permalink: /LibSBGN/ValidationEntryPage/
----
-
 Validation Topics
 -----------------
 

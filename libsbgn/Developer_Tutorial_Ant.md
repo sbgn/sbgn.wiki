@@ -1,8 +1,3 @@
----
-title: LibSBGN Developer Tutorial Ant
-permalink: /LibSBGN/Developer_Tutorial_Ant/
----
-
 Compiling from source (using ant)
 =================================
 

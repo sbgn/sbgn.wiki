@@ -1,8 +1,3 @@
----
-title: Events SBGN-6
-permalink: /Events/SBGN-6/
----
-
 SBGN 6 was part of the first [COMBINE meeting](http://sbml.org/Events/Forums/COMBINE_2010), together with the SBML and SED-ML meeting, held as a satellite of the [ICSB](http://www.icsb2010.org.uk/).
 
 COMBINE Breakout Discussion

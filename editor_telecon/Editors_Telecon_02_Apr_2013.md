@@ -1,8 +1,3 @@
----
-title: Editors Telecon 02 Apr 2013
-permalink: /Editors_Telecon_02_Apr_2013/
----
-
 Present:
 
 -   Alice Villéger (AV) not during TC, but comments beforehand

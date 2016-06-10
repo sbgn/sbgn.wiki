@@ -1,8 +1,3 @@
----
-title: LibSBGN MeetingAgenda
-permalink: /LibSBGN/MeetingAgenda/
----
-
 Agenda for meeting of June 2012
 -------------------------------
 

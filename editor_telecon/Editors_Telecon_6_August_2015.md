@@ -1,8 +1,3 @@
----
-title: Editors Telecon 6 August 2015
-permalink: /Editors_Telecon_6_August_2015/
----
-
 SBGN editors conference call, 6 August, 2015.
 
 Participants: Stuart, Augustin, Huaiyu

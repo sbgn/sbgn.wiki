@@ -1,8 +1,3 @@
----
-title: Events SBGN-2
-permalink: /Events/SBGN-2/
----
-
 <big>The second Systems Biology Graphical Notation workshop was held on October 7, the day before [ICSB 2006](http://www.icsb-2006.org/), in Yokohama, Japan.</big> The meeting venue was the [Yokohama World Porters in Yokohama](http://www.welcome.city.yokohama.jp/convention/eng/search/details.php?fid=E008).
 
 The SBGN workshop was aimed at intensive discussions about the formation of a standard for the graphical display for biological network diagrams. Diagrams may cover a wide range of biological processes and express various levels of abstraction.

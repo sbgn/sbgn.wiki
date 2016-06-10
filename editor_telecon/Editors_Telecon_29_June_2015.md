@@ -1,8 +1,3 @@
----
-title: Editors Telecon 29 June 2015
-permalink: /Editors_Telecon_29_June_2015/
----
-
 Topics
 ------
 

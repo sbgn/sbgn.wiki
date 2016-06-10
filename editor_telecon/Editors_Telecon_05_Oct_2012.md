@@ -1,8 +1,3 @@
----
-title: Editors Telecon 05 Oct 2012
-permalink: /Editors_Telecon_05_Oct_2012/
----
-
 Present:
 
 -   Alice Villéger (AV)

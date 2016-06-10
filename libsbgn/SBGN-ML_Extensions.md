@@ -1,8 +1,3 @@
----
-title: LibSBGN SBGN-ML Extensions
-permalink: /LibSBGN/SBGN-ML_Extensions/
----
-
 Extending LibSBGN
 =================
 

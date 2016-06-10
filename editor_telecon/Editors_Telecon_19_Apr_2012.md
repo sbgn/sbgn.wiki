@@ -1,8 +1,3 @@
----
-title: Editors Telecon 19 Apr 2012
-permalink: /Editors_Telecon_19_Apr_2012/
----
-
 Present:
 
 -   Emek Demir (ED)

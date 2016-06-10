@@ -1,8 +1,3 @@
----
-title: LibSBGN Bug Tracker FAQ
-permalink: /LibSBGN/Bug_Tracker_FAQ/
----
-
 Who can use the tracker?
 ========================
 

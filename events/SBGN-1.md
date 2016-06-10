@@ -1,8 +1,3 @@
----
-title: Events SBGN-1
-permalink: /Events/SBGN-1/
----
-
 February 11-12, 2006, at [AIST](http://www.aist.go.jp/index_en.html) in Tokyo, Japan.
 
 Introduction

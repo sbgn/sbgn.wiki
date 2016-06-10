@@ -1,8 +1,3 @@
----
-title: AF node
-permalink: /AF_node/
----
-
 AF nodes
 --------
 

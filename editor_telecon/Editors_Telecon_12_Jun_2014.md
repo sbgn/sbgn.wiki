@@ -1,8 +1,3 @@
----
-title: Editors Telecon 12 Jun 2014
-permalink: /Editors_Telecon_12_Jun_2014/
----
-
 Present:
 
 -   Huaiyu Mi (HM)

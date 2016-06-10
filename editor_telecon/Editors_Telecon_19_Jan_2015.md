@@ -1,8 +1,3 @@
----
-title: Editors Telecon 19 Jan 2015
-permalink: /Editors_Telecon_19_Jan_2015/
----
-
 Welcome Augustin and Robin to the SBGN Editorial Board
 ------------------------------------------------------
 

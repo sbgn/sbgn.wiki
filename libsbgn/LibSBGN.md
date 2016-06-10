@@ -1,8 +1,3 @@
-About LibSBGN
-=============
-
-The main goal of LibSBGN is to provide a standard electronic implementation for [SBGN](/Main_Page "wikilink").
-
 Download
 --------
 

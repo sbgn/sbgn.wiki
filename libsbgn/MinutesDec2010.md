@@ -1,8 +1,3 @@
----
-title: LibSBGN MinutesDec2010
-permalink: /LibSBGN/MinutesDec2010/
----
-
 LibSBGN Meeting notes, 14 December 2010
 
 Present: Frank Bergmann Alice Vileger Sarah Boyd Tobias Czauderna Martijn van Iersel

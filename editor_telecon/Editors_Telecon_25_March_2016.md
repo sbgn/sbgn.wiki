@@ -1,8 +1,3 @@
----
-title: Editors Telecon 25 March 2016
-permalink: /Editors_Telecon_25_March_2016/
----
-
 SBGN editor conference call minutes March 25th, 2016.
 
 Participants:

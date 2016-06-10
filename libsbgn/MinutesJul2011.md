@@ -1,8 +1,3 @@
----
-title: LibSBGN MinutesJul2011
-permalink: /LibSBGN/MinutesJul2011/
----
-
 Present: Frank, Alice, Tobias, Gael, Martijn
 
 -   Tobias completed the AF test-cases. The next step is tool support for AF.

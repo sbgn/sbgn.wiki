@@ -1,8 +1,3 @@
----
-title: LibSBGN MinutesOct2010
-permalink: /LibSBGN/MinutesOct2010/
----
-
 Meeting Notes, October 7, 2010, During COMBINE in Edinburgh
 
 Present: Emek Demir, Stuart Moodie, Anatoly , Gary Bader, Martijn van Iersel, Alice Vileger, Tobias Czauderna, Falk Schreiber, Huaiyu Mi, Augustin Luna

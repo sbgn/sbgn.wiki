@@ -1,8 +1,3 @@
----
-title: LibSBGN MinutesNov2010
-permalink: /LibSBGN/MinutesNov2010/
----
-
 Below are the meeting notes for last week's meeting. Unfortunately, somehow my EVO recording got corrupted halfway through, so I might have missed some things. Please let me know if I missed something important.
 
 Meeting notes, Wednesday November 17, 2010

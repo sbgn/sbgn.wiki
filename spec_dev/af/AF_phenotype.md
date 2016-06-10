@@ -1,8 +1,3 @@
----
-title: AF phenotype
-permalink: /AF_phenotype/
----
-
 AF phenotype glyph survey
 -------------------------
 

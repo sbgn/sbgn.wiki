@@ -1,8 +1,3 @@
----
-title: LibSBGN SchematronHowto
-permalink: /LibSBGN/SchematronHowto/
----
-
 Concept and Features
 --------------------
 

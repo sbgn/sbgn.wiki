@@ -1,8 +1,3 @@
----
-title: LibSBGN OnlineMeetings
-permalink: /LibSBGN/OnlineMeetings/
----
-
 General
 =======
 

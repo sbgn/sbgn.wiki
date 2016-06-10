@@ -1,8 +1,3 @@
----
-title: Events SBGN-10
-permalink: /Events/SBGN-10/
----
-
 SBGN-10 will consist of a premeeting of [COMBINE 2014](http://co.mbine.org/events/COMBINE_2014) from August 16th to 17th 2014, and will be part of [COMBINE 2014](http://co.mbine.org/events/COMBINE_2014) from August 18th to 22nd in Los Angeles, USA. As many SBGN developers are also involved in other projects and standards the premeeting will allow people to participate in the SBGN discussion without distraction and develop the specifications to be discussed at [COMBINE 2014](http://co.mbine.org/events/COMBINE_2014).
 
 Registration

@@ -1,8 +1,3 @@
----
-title: Events SBGN-7.5
-permalink: /Events/SBGN-7.5/
----
-
 SBGN-7.5 was held from May 21st to 25rd, 2012, in Maastricht, Netherlands, at the School of management.
 
 Tuesday 22 afternoon: Mixed maps

@@ -1,8 +1,3 @@
----
-title: LibSBGN SBGN-ML Roadmap
-permalink: /LibSBGN/SBGN-ML_Roadmap/
----
-
 SBGN-ML Roadmap
 ===============
 

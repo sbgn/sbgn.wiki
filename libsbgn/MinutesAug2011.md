@@ -1,8 +1,3 @@
----
-title: LibSBGN MinutesAug2011
-permalink: /LibSBGN/MinutesAug2011/
----
-
 Present: Augustin, Tobias, Alice, Frank, Martijn
 
 SBGN-ML Varia

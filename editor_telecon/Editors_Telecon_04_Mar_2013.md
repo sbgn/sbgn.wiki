@@ -1,8 +1,3 @@
----
-title: Editors Telecon 04 Mar 2013
-permalink: /Editors_Telecon_04_Mar_2013/
----
-
 Present:
 
 -   Alice Villéger (AV)

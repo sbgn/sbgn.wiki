@@ -1,8 +1,3 @@
----
-title: LibSBGN Developer Tutorial Eclipse
-permalink: /LibSBGN/Developer_Tutorial_Eclipse/
----
-
 This tutorial describes in 3 steps how to build the LibSBGN java classes and/or the LibSBGN jar using Eclipse.
 
 Preparation

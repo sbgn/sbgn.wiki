@@ -1,8 +1,3 @@
----
-title: Editors Telecon 16 November 2015
-permalink: /Editors_Telecon_16_November_2015/
----
-
 SBGN Editors Call, November 16th, 2015
 
 Participants: Augustin, Huaiyu, Robin, Stuart, Tobias.

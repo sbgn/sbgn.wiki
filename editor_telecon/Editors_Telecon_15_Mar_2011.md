@@ -1,8 +1,3 @@
----
-title: Editors Telecon 15 Mar 2011
-permalink: /Editors_Telecon_15_Mar_2011/
----
-
 Present:
 
 -   Emek Demir (ED)

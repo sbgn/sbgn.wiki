@@ -1,8 +1,3 @@
----
-title: LibSBGN Developer Tutorial
-permalink: /LibSBGN/Developer_Tutorial/
----
-
 This tutorial is intended for developers who want to read from or write to the SBGN-ML file format. Currently, LibSBGN handles reading, writing and validation of SBGN-ML files. Rendering and conversion to various formats is planned for the future.
 
 LibSBGN for Java developers

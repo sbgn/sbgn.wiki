@@ -1,8 +1,3 @@
----
-title: LibSBGN MinutesSep2011
-permalink: /LibSBGN/MinutesSep2011/
----
-
 Present: Katja Wegner, Gael Jalowicki, Frank Bergmann, Tobias Czauderna, Martijn van Iersel, Augustin Luna, Falk Schreiber, Huaiyu Mi, Stuart Moodie, Anatoly Sorokin, Akira Funahasi, Yukiko Matsuoka
 
 Java constants

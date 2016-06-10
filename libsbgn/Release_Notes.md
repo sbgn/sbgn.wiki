@@ -1,8 +1,3 @@
----
-title: LibSBGN Release Notes
-permalink: /LibSBGN/Release_Notes/
----
-
 Milestone 2, December 2011
 --------------------------
 

@@ -1,8 +1,3 @@
----
-title: LibSbgnMeeting090409
-permalink: /LibSbgnMeeting090409/
----
-
 Summary of the discussion on SBGN exchange format, Waiheke Island, New Zealand, 09 April 2009
 ---------------------------------------------------------------------------------------------
 

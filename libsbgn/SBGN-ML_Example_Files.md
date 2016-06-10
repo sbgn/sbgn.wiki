@@ -1,8 +1,3 @@
----
-title: LibSBGN SBGN-ML Example Files
-permalink: /LibSBGN/SBGN-ML_Example_Files/
----
-
 This page provides some SBGN-ML example files created with LibSBGN.
 
 Examples 1 to 5 are based on the examples in the SBGN Process Description specification [\[1](/#1 "wikilink")\].

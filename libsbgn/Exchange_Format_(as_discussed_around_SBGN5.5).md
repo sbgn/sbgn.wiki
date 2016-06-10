@@ -1,8 +1,3 @@
----
-title: LibSBGN Exchange Format (as discussed around SBGN5.5)
-permalink: /LibSBGN/Exchange_Format_(as_discussed_around_SBGN5.5)/
----
-
 a.k.a. "SBGN-ML"
 
 Purpose

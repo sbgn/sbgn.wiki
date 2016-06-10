@@ -1,8 +1,3 @@
----
-title: Editors Telecon 19 Mar 2015
-permalink: /Editors_Telecon_19_Mar_2015/
----
-
 Participants
 ------------
 
