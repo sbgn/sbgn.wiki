@@ -40,8 +40,8 @@ Agenda
 | 14:00 - 14:30               | **Introduction of DiseaseMap Project** ([pdf](/Media:SBGN10_DiseaseMap_A_Mazein.pdf "wikilink")) | Alexander Mazein |
 | 14:30 - 15:00               | **Visualization of Rule-Base Modeling** ([pdf](/Media:SBGN-blinov-6.pdf "wikilink"))             | Michale Blinov   |
 | 15:00 - 15:50               | **PD Specification L2**                                                                          |                  |
-| -generic / protein families |                                                                                                  |
-| -style sheets               |                                                                                                  |
+| | -generic / protein families |                                                                                                  |
+| | -style sheets               |                                                                                                  |
 | 15:50 - 16:20               | **Coffee break**                                                                                 |                  |
 | 16:20 - 18:15               | **PD L2 Discussion** (cont.)                                                                     |                  |
 ||
