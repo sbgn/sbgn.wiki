@@ -3,7 +3,7 @@
 Systems Biology Graphical Notation
 ===============
 
-[[Home]]
+###[[Home]]
 
 ###[[Events]]
 - [[Logistics]]
