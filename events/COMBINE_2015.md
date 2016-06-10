@@ -1,1 +1,0 @@
-Follow the link to find out more about [COMBINE 2015](http://co.mbine.org/events/COMBINE_2015).
