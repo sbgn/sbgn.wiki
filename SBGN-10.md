@@ -58,18 +58,18 @@ Agenda
 | 10:45 - 11:15                                                                                        | **SBGN-AF representation of LEGO** ([pdf](/Media:LEGO_presentation_SBGN_Huaiyu.pdf "wikilink")) | Huaiyu Mi        |
 | 11:15 - 11:45                                                                                        | **AF Specification L1V2**                                                                       | Huaiyu Mi        |
 | 11:45 - 12:30                                                                                        | **Mapping SBGN to BioPAX**                                                                      |                  |
-| - CellDesigner to BioPAX conversion ([pdf](/Media:CellDesigner_to_BioPAX_conversion.pdf "wikilink")) | Anushya Muruganujan                                                                             |
-| - Discussion                                                                                         |                                                                                                 |
+| | - CellDesigner to BioPAX conversion ([pdf](/Media:CellDesigner_to_BioPAX_conversion.pdf "wikilink")) | Anushya Muruganujan                                                                             |
+| | - Discussion                                                                                         |                                                                                                 |
 | 12:30 - 13:40                                                                                        | **Lunch**                                                                                       |                  |
 | 13:45 - 15:30                                                                                        | **ER Specification L1V2** ([pdf](/Media:ER_update_Anatolgy.pdf "wikilink"))                     | Anatoly Sorokin  |
 | 15:30 - 16:00                                                                                        | **Coffee break**                                                                                |                  |
 | 16:00 - 18:00                                                                                        | **The future**                                                                                  |                  |
-| - funding opportunities                                                                              |                                                                                                 |
-| - SBGN dissemination                                                                                 |                                                                                                 |
-| - editorial election                                                                                 |                                                                                                 |
-| - SBGN competition                                                                                   |                                                                                                 |
-| - next SBGN meeting                                                                                  |                                                                                                 |
-| - actions and timescales                                                                             |                                                                                                 |
+| | - funding opportunities                                                                              |                                                                                                 |
+| | - SBGN dissemination                                                                                 |                                                                                                 |
+| | - editorial election                                                                                 |                                                                                                 |
+| | - SBGN competition                                                                                   |                                                                                                 |
+| | - next SBGN meeting                                                                                  |                                                                                                 |
+| | - actions and timescales                                                                             |                                                                                                 |
 ||
 
 Meeting Minutes
