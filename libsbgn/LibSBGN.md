@@ -1,8 +1,3 @@
----
-title: LibSBGN
-permalink: /LibSBGN/
----
-
 About LibSBGN
 =============
 
