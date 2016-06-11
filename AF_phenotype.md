@@ -15,7 +15,7 @@ The topic was discussed at the HARMONY in April, and a few solutions have been s
 
 Remove *perturbation* as an activity node. Instead, use it as a decoration of an activity node like *macromolecule* or *nucleic acid feature*.
 
-Examples: the [glyph](/Media:_Perturbation.png "wikilink"), [PPAR pathway](/Media:_PPAR-perturbation.png "wikilink").
+Examples: the [glyph](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Perturbation.png), [PPAR pathway](/Media:_PPAR-perturbation.png "wikilink").
 
 **B. Solutions of *phenotype***
 
