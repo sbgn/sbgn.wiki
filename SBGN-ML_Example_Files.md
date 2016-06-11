@@ -1,11 +1,11 @@
 This page provides some SBGN-ML example files created with LibSBGN.
 
-Examples 1 to 5 are based on the examples in the SBGN Process Description specification [[1](/#1)].
+Examples 1 to 5 are based on the examples in the SBGN Process Description specification [[1](#1.)].
 
 Glycolysis
 ----------
 
-This example illustrates how SBGN can be used to describe metabolic pathways. [[1](/#1)]
+This example illustrates how SBGN can be used to describe metabolic pathways. [[1](#1.)]
 
 Download [glycolysis.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/glycolysis.sbgn)
 
@@ -14,7 +14,7 @@ Download [glycolysis.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/t
 Insulin-like Growth Factor (IGF) signalling
 -------------------------------------------
 
-This example shows the use of compartments and how details can be hidden by using a submap. The submap is shown in the next example. [[1](/#1)]
+This example shows the use of compartments and how details can be hidden by using a submap. The submap is shown in the next example. [[1](#1.)]
 
 Download [insulin-like_growth_factor_signaling.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/insulin-like_growth_factor_signaling.sbgn)
 
@@ -23,7 +23,7 @@ Download [insulin-like_growth_factor_signaling.sbgn](https://libsbgn.svn.sourcef
 MAPK cascade
 ------------
 
-A submap of the previous map showing the MAPK cascade. [\[1](/#1)\]
+A submap of the previous map showing the MAPK cascade. [\[1](#1.)\]
 
 Download [mapk_cascade.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/mapk_cascade.sbgn)
 
@@ -32,7 +32,7 @@ Download [mapk_cascade.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn
 Neuronal/Muscle signalling
 --------------------------
 
-A description of inter-cellular signalling using SBGN. [[1](/#1)]
+A description of inter-cellular signalling using SBGN. [[1](#1.)]
 
 Download [neuronal_muscle_signalling.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/neuronal_muscle_signalling.sbgn)
 
@@ -41,7 +41,7 @@ Download [neuronal_muscle_signalling.sbgn](https://libsbgn.svn.sourceforge.net/s
 Activated STAT1alpha induction of the IRF1 gene
 -----------------------------------------------
 
-An example of gene regulation using logical operators. [[1](/#1)]
+An example of gene regulation using logical operators. [[1](#1.)]
 
 Download [activated_stat1alpha_induction_of_the_irf1_gene.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/activated_stat1alpha_induction_of_the_irf1_gene.sbgn)
 
@@ -61,6 +61,7 @@ Download [central_plant_metabolism.sbgn](https://libsbgn.svn.sourceforge.net/svn
 References
 ----------
 
-<span id="1">\[1\]</span> S. Moodie, N. Le Novere, E. Demir, H. Mi, and F. Schreiber. Systems Biology Graphical Notation: Process Description language Level 1. Available from Nature Precedings <http://precedings.nature.com/documents/3721/version/2> (2010).
-
-<span id="2">\[2\]</span> E. Grafahrend-Belau, S. Weise, D. Koschützki, U. Scholz, B. H. Junker, and F. Schreiber. [MetaCrop: a detailed database of crop plant metabolism](http://nar.oxfordjournals.org/cgi/content/full/36/suppl_1/D954). Nucleic Acids Research, 36(Database issue):D954-D958 (2008).
+1.
+S. Moodie, N. Le Novere, E. Demir, H. Mi, and F. Schreiber. Systems Biology Graphical Notation: Process Description language Level 1. Available from Nature Precedings <http://precedings.nature.com/documents/3721/version/2> (2010).
+2.
+ E. Grafahrend-Belau, S. Weise, D. Koschützki, U. Scholz, B. H. Junker, and F. Schreiber. [MetaCrop: a detailed database of crop plant metabolism](http://nar.oxfordjournals.org/cgi/content/full/36/suppl_1/D954). Nucleic Acids Research, 36(Database issue):D954-D958 (2008).
