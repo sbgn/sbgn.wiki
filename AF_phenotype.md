@@ -25,8 +25,8 @@ Below is a summary of the suggestions gathered at the HARMONY
    * [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal1.png)
    * Problem: It loses the specificity to represent something that is observed.
 2. Remove *phenotype* glyph, use *activity node* with a specific decoration that reflects the fact that it can be observed.
---*   [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal2.png)
---*   Problem: a new glyph has to be designed, and its meaning is similar to that of *phenotype*.
+   ... [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal2.png)
+   ... Problem: a new glyph has to be designed, and its meaning is similar to that of *phenotype*.
 3. Remove *phenotype* glyph, use *activity node* with a *phenotype* glyph as a decoration.
 --*   [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal3.png)
 --*   Problem: *phenotype* glyph is a process node in PD, and semantically it should not be used as a decoration.
