@@ -1,1 +1,1 @@
-Welcome to the sbgn wiki!
+This wiki is for the development of the Systems Biology Graphical Notation (SBGN) and libSBGN (the SBGN API). 
