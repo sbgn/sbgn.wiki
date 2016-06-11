@@ -58,15 +58,15 @@ Validation
     -   A schematron rule
     -   SBGN-ML negative test-case
     -   SBGN-ML positive test-case
--   We'll start gathering rules on this wiki page: [ValidationRules](/LibSBGN/ValidationRules "wikilink")
+-   We'll start gathering rules on this wiki page: [[ValidationRules]]
     -   For Alice, this can go hand in hand with her SBGN editorial duties.
     -   According to Augustin, textual description can be stored in schematron xml.
     -   Augustin also suggests to also include "warning rules" for usage that is not wrong but goes against recommendation.
 -   A schematron rule and ant target to run is already checked into subversion by Augustin
 
-ACTION: everybody can start adding rules to the [ValidationRules](/LibSBGN/ValidationRules "wikilink") wiki page
+ACTION: everybody can start adding rules to the [[ValidationRules]] wiki page
 
-ACTION: Martijn and Augustin will create a [SchematronHowto](/LibSBGN/SchematronHowto "wikilink") wiki page
+ACTION: Martijn and Augustin will create a [[SchematronHowto]] wiki page
 
 ACTION: everybody: read up on schematron before Harmony, start playing with a couple of rules.
 
