@@ -2,4 +2,4 @@ SBGN 6.5 was part of the first [HARMONY meeting](http://www.biopax.org/harmony.p
 
 Here is a summary of some of the issues which have been discussed: [Discussion on Issues](SBGN-6.5-Discussion-on-Issues)
 
-See also: [Events/SBGN-6.5/SBGN_languages_breakout_topics](/Events/SBGN-6.5/SBGN_languages_breakout_topics "wikilink")
+See also: [Breakout Topics](SBGN-6.5-Breakout-Topics)
