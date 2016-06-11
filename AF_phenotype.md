@@ -22,8 +22,8 @@ Examples: the [glyph](https://raw.githubusercontent.com/sbgn/wiki-files/master/A
 Below is a summary of the suggestions gathered at the HARMONY
 
 1. Remove *phenotype* glyph, and use *activity node* to represent it.
-- [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal1.png)
-- Problem: It loses the specificity to represent something that is observed.
+   * [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal1.png)
+   * Problem: It loses the specificity to represent something that is observed.
 2. Remove *phenotype* glyph, use *activity node* with a specific decoration that reflects the fact that it can be observed.
 --*   [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal2.png)
 --*   Problem: a new glyph has to be designed, and its meaning is similar to that of *phenotype*.
