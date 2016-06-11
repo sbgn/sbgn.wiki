@@ -22,33 +22,24 @@ Examples: the [glyph](https://raw.githubusercontent.com/sbgn/wiki-files/master/A
 Below is a summary of the suggestions gathered at the HARMONY
 
 1. Remove *phenotype* glyph, and use *activity node* to represent it.
-
 -   [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal1.png)
 -   Problem: It loses the specificity to represent something that is observed.
-
 2. Remove *phenotype* glyph, use *activity node* with a specific decoration that reflects the fact that it can be observed.
-
 -   [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal2.png)
 -   Problem: a new glyph has to be designed, and its meaning is similar to that of *phenotype*.
-
 3. Remove *phenotype* glyph, use *activity node* with a *phenotype* glyph as a decoration.
-
 -   [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal3.png)
 -   Problem: *phenotype* glyph is a process node in PD, and semantically it should not be used as a decoration.
-
 4. Keep *phenotype* glyph, and it can only be the output of an influence arc, but design a new influence arc such as “causation”.
-
 -   [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal4.png)
 -   Problem: need to create a new arc glyph and its meaning could potentially be the same as existing ones.
-
 5. Allow *phenotype* glyph to be both input and output of influence arcs.
-
 -   [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal5.png)
 -   Problem: It is not consistent with that of PD. In PD, a *phenotype* can only be the boundary of the pathway, i.e., the target of an arc.
-
 6. Keep the current spec, i.e., *phenotype* glyph can only be the output of an arc.
 
-Results of the voting.
+
+**Results of the voting**
 
 1 vote - proposal 1
 
