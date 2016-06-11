@@ -1,9 +1,4 @@
----
-title: Elections
-permalink: /Elections/
----
-
-<span class="h-icon-editors">Election of editors 2015</span>
+Election of editors 2015
 ------------------------------------------------------------
 
 The vote was confidential, and the results handled by Tobias Czauderna. 23 eligible voters participated in the election. Since two editors were to be replaced, two votes were requested per voter. Of the 23 eligible voters 21 voted for 2 candidates and two voters voted for one candidate only. The results were as follow.
