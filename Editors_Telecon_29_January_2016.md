@@ -10,7 +10,7 @@ Agenda and Minutes
 1.  PD spec
 
 -   Alex: Equivalence glyph and grouping are missing in the spec.
--   Nicolas: This was voted after the Heidelberg hackathon (http://www.sbgn.org/Documentation_votes). The grouping feature is used widely by SBGN users.
+-   Nicolas: This was voted after the Heidelberg hackathon [[Documentation_votes]]. The grouping feature is used widely by SBGN users.
 
 1.  Spec consistency
 
