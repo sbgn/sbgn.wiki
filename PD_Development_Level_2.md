@@ -1,13 +1,14 @@
 This page serves as a portal to the discussions towards the development of SBGN Process Description Level 2.
 
--   [Process viewed as Petri-Nets](/#Process_viewed_as_Petri-Nets "wikilink")
--   [Stylesheets](/#Stylesheets "wikilink")
--   [Mixed maps](/#Mixed_maps "wikilink")
--   [Simplification and clarity](/#Simplification_and_clarity "wikilink")
--   [Moving compartments](/#Moving_compartments "wikilink")
--   [Multi-compartment entities](/#Multi-compartment_entities "wikilink")
+-   [Process viewed as Petri-Nets](#process-viewed-as-petri-nets)
+-   [Stylesheets](#stylesheets)
+-   [Using logical gates](#using-logical-gates)
+-   [Mixed maps](#mixed-maps)
+-   [Simplification and clarity](#simplification-and-clarity)
+-   [Moving compartments](#moving-compartments)
+-   [Multi-compartment entities](#multi-compartment-entities)
 
-Process viewed as Petri-Nets
+## Process viewed as Petri-Nets
 ----------------------------
 
 1) Overload of production and reversible arcs is a long standing issue in PD Level 1. This has led to numerous discussions and a vote. [various solutions](/Events/SBGN-6/SBGN_languages_breakout_topics#Reversible_arc "wikilink") were explored, then the [spectrum of possibilities](/Events/SBGN-6.5/SBGN_languages_breakout_topics#Reversible_arc "wikilink") expanded further. We had a [PD_development\#On_reversible_arcs](/PD_development#On_reversible_arcs "wikilink") that only excluded the use of doubled arcs, and annotation of the node.
@@ -26,7 +27,7 @@ Several groups called for a Petri-Net type of representation, which is an accept
 
 -   That solves the overload between consumption and equivalence arc
 
-Using logical gates
+## Using logical gates
 -------------------
 
 In the initial phase of SBGN development, the logical combination of EPN influences on processes was represented using logical gates. There were a series of discussions based on the exact semantic of those combinations, that led to abandon the standard logical gates and use circles instead. Since the shape was the same for all, that led to another complicated discussion on which symbols to use, that resulted in using words rather than symbols.
@@ -45,7 +46,7 @@ The use of circles does not work well:
 
 There is an existing standard for graphically representing logical operators. Using them would solve the problem of directionality, of labelling, would increase instant recognition, and would make the maps nicer.
 
-Stylesheets
+## Stylesheets
 -----------
 
 1) The representation of an entity is often contextual. For instance, EGFR can be iewed as a receptor (for EGF) or an enzyme (tyrosine kinase). RXR can be viewed as a receptor (for retinoic acid) or as a transcription factor.
@@ -58,7 +59,7 @@ One solution proposed as early as 2007 was the use of stylesheets. The styleshee
 
 The issue was discussed further in HARMONY 2012.
 
-Mixed maps
+## Mixed maps
 ----------
 
 Many maps found in the scientific literature or in textbooks are mixed maps. For instance a signalling pathway would be described largely using AF, but the phosphorylation events would be described using PD. Often events involving simple chemicals are described using PD while events involving proteins are described using AF.
@@ -67,19 +68,19 @@ Most signalling maps would completely explode if using proper PD. However, the c
 
 It would therefore be desirable to be able to link different maps using different languages, within a larger ensemble. Different solutions have been discussed at [HARMONY 2011](/Events/SBGN-7.5 "wikilink").
 
-Simplification and clarity
+## Simplification and clarity
 --------------------------
 
 The initial design of SBGN PD started from the symbols, and the syntax evolved later on. The structure of the language became more and more clear and simple, and some of the symbols are either no longer necessary or completely getting in the way. Examples are association/dissociation (are processes, could be represented as process (square, with open / filled circle inside if necessary), catalysis etc. In addition, the set of three languages is now really clear: AF is all about square angle occurrents. ER is all about round angle continuants. And PD would be a perfect bi-partite graph is the EPN did not have so many shapes, some confusing (a simple chemical may look like a logical get), some hard to draw (nucleic acid feature).
 
 A proposal was made to simplify the language by deprecating a few symbols and using stylesheets instead.
 
-Moving compartments
+## Moving compartments
 -------------------
 
 While SBGN languages are good to represent biochemical networks, they are currently difficult to use to depict cell biology. One of the biggest hurdles is to represent moving or transforming compartments. If '"a" compartment is represented twice on the graph, the resulting map contains two compartments, which is fine (similar to translocation of EPNs). However, all the EPNs contained by the compartment have to be duplicated and transport processes created for all of them. Although this has been discussed a few times, no progress has been made. Should-we use submaps? unit of info on compartments? New rules?
 
-Multi-compartment entities
+## Multi-compartment entities
 --------------------------
 
 The existence of multi-compartment entities is arguably the most debated issue of SBGN PD, and the most enquired for evolution of the language. At the moment an EPN belongs to a compartment. Therefore a transmembrane receptor must belong to one compartment. One solution is that it belongs to the membrane. That forces the existence of the membrane as a compartment. The only elegant solution is to put the membrane compartment "underneath" the cytosol, so as to have a nice one-membrane separation (see [this example](/Documents/PD_L1_FAQ#How_can-I_represent_multi-compartment_reactions_without_multiplying_the_.28ugly.29_compartment_boundaries.3F "wikilink") of the PD FAQ), and to draw all the compartments first and then the EPNs (so that transmembrane proteins are not partially hidden by the compartment above.
