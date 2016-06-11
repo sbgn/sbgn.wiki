@@ -1,3 +1,4 @@
+
 In the 2014 COMBINE, we started the discussion with the SBOLv (Synthetic Biology Ontology Language Visual) community about how to support their visual representations using SBGN diagrams. More extensive and detailed discussions were carried out at the 2015 COMBINE. The details of the discussion can be found in the [COMBINE 2015 report](https://docs.google.com/document/d/1C7PSlKg7NrN9lYVHT2Mmh2x07hXFxlzzR5joNInoI8w/edit?usp=sharing)
 
 The followings are the consensus reached during the discussion:
