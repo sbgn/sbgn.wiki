@@ -43,7 +43,7 @@ Below is a summary of the suggestions gathered at the HARMONY
 
 5. Allow *phenotype* glyph to be both input and output of influence arcs.
 
--   [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Penotype_proposal5.png)
+-   [Example](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_phenotype/Phenotype_proposal5.png)
 -   Problem: It is not consistent with that of PD. In PD, a *phenotype* can only be the boundary of the pathway, i.e., the target of an arc.
 
 6. Keep the current spec, i.e., *phenotype* glyph can only be the output of an arc.
