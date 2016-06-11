@@ -11,11 +11,11 @@ This page serves as a portal to the discussions towards the development of SBGN 
 ## Process viewed as Petri-Nets
 ----------------------------
 
-1) Overload of production and reversible arcs is a long standing issue in PD Level 1. This has led to numerous discussions and a vote. [various solutions](/Events/SBGN-6/SBGN_languages_breakout_topics#Reversible_arc "wikilink") were explored, then the [spectrum of possibilities](/Events/SBGN-6.5/SBGN_languages_breakout_topics#Reversible_arc "wikilink") expanded further. We had a [PD_development\#On_reversible_arcs](/PD_development#On_reversible_arcs "wikilink") that only excluded the use of doubled arcs, and annotation of the node.
+1) Overload of production and reversible arcs is a long standing issue in PD Level 1. This has led to numerous discussions and a vote. [various solutions](/Events/SBGN-6/SBGN_languages_breakout_topics#Reversible_arc) were explored, then the [spectrum of possibilities](/Events/SBGN-6.5/SBGN_languages_breakout_topics#Reversible_arc) expanded further. We had a [PD_development\#On_reversible_arcs](/PD_development#On_reversible_arcs) that only excluded the use of doubled arcs, and annotation of the node.
 
 2) SBGN PD started from the CellDesigner notation, that only contained one type of nodes. The process node was added on top of the transition arc, to avoid misunderstanding regarding left and right in case of reversible arcs and to provide anchors for the modulatory arcs. It resulted in a bipartite graph.
 
-Several groups called for a Petri-Net type of representation, which is an accepted standard way of representing bipartite graphs describing processes. This correspond to [solutions 2 and 6 proposed in HARMONY 2011](/Events/SBGN-6.5/SBGN_languages_breakout_topics#Reversible_arc "wikilink")
+Several groups called for a Petri-Net type of representation, which is an accepted standard way of representing bipartite graphs describing processes. This correspond to [solutions 2 and 6 proposed in HARMONY 2011](/Events/SBGN-6.5/SBGN_languages_breakout_topics#Reversible_arc)
 
 -   That solves the problem of production/reversible overload
 
@@ -66,7 +66,7 @@ Many maps found in the scientific literature or in textbooks are mixed maps. For
 
 Most signalling maps would completely explode if using proper PD. However, the combinatorial complexity is often coming from a limited amount of entities.
 
-It would therefore be desirable to be able to link different maps using different languages, within a larger ensemble. Different solutions have been discussed at [HARMONY 2011](/Events/SBGN-7.5 "wikilink").
+It would therefore be desirable to be able to link different maps using different languages, within a larger ensemble. Different solutions have been discussed at [HARMONY 2011](/Events/SBGN-7.5).
 
 ## Simplification and clarity
 --------------------------
@@ -83,4 +83,4 @@ While SBGN languages are good to represent biochemical networks, they are curren
 ## Multi-compartment entities
 --------------------------
 
-The existence of multi-compartment entities is arguably the most debated issue of SBGN PD, and the most enquired for evolution of the language. At the moment an EPN belongs to a compartment. Therefore a transmembrane receptor must belong to one compartment. One solution is that it belongs to the membrane. That forces the existence of the membrane as a compartment. The only elegant solution is to put the membrane compartment "underneath" the cytosol, so as to have a nice one-membrane separation (see [this example](/Documents/PD_L1_FAQ#How_can-I_represent_multi-compartment_reactions_without_multiplying_the_.28ugly.29_compartment_boundaries.3F "wikilink") of the PD FAQ), and to draw all the compartments first and then the EPNs (so that transmembrane proteins are not partially hidden by the compartment above.
+The existence of multi-compartment entities is arguably the most debated issue of SBGN PD, and the most enquired for evolution of the language. At the moment an EPN belongs to a compartment. Therefore a transmembrane receptor must belong to one compartment. One solution is that it belongs to the membrane. That forces the existence of the membrane as a compartment. The only elegant solution is to put the membrane compartment "underneath" the cytosol, so as to have a nice one-membrane separation (see [this example](/Documents/PD_L1_FAQ#How_can-I_represent_multi-compartment_reactions_without_multiplying_the_.28ugly.29_compartment_boundaries.3F) of the PD FAQ), and to draw all the compartments first and then the EPNs (so that transmembrane proteins are not partially hidden by the compartment above.
