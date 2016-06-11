@@ -1,4 +1,4 @@
-*[[Editor_Telecon_13_Jan_2011]]
+  * [[Editor_Telecon_13_Jan_2011]]
 *[[Editors_Telecon_02_Apr_2013]]
 *[[Editors_Telecon_04_Mar_2013]]
 *[[Editors_Telecon_04_Nov_2013]]
