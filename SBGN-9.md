@@ -1,4 +1,4 @@
-SBGN-9 will be held from April 29th to May 2nd, 2013, in [Edinburgh](http://en.wikipedia.org/wiki/Edinburgh), Scotland.
+SBGN 9 will be held from April 29th to May 2nd, 2013, in [Edinburgh](http://en.wikipedia.org/wiki/Edinburgh), Scotland.
 
 The meeting will be an opportunity for the SBGN community to meet face-to-face and to discuss SBGN development. In particular we want to discuss not only the current SBGN specifications, but also the future development of SBGN. Since it will be dedicated to just SBGN and will take place over 4 days it will be arguably the most important meet we have had since the Okinawa Hackathon in 2008.
 
@@ -19,7 +19,7 @@ Agenda
 | 12:00pm – 1:00pm | *Lunch*                                                                                                                     |
 | 1:00pm – 1:30pm  | Welcome / Introduction ([pdf](/Media:SBGN9Intro.pdf "wikilink"))                                                            | Stuart Moodie          |
 | 1:30pm – 2:15pm  | SBGN overview and status update ([pdf](/Media:SBGN9updateAS.pdf "wikilink"))
-                    SBGN issues to discuss (community feedback)                                                                                  | Chair: Anatoly Sorokin |
+| |                    SBGN issues to discuss (community feedback)                                                                                  | Chair: Anatoly Sorokin |
 | 2:15pm – 2:30pm  | Status update: LibSBGN ([pdf](/Media:SBGN9libSBGN.pdf "wikilink")) and SBGN.org ([pdf](/Media:SBGN9Website.pdf "wikilink")) | Tobias Czauderna       |
 | 2:30pm – 3:30pm  | AF development - issues ([pdf](/Media:SBGN9AF.pdf "wikilink"))                                                              | Chair: Falk Schreiber  |
 | 3:30pm – 4:00pm  | *Coffee break*                                                                                                              |
@@ -33,19 +33,19 @@ Agenda
 | 8:30am – 10:00am                                                                                                       | ER development *continued*                                                        | Chair: Anatoly Sorokin |
 | 10:00am – 10:30am                                                                                                      | *Morning tea*                                                                     |
 | 10:30am – 12:30pm                                                                                                      | **PD development - issues and L1V2** ([pdf](/Media:SBGN9PDUpdate.pdf "wikilink")) | Chair: Stuart Moodie   |
-| Identity gates and generics in SBGN PD ([pdf](/Media:SBGN9PDGenerics.pdf "wikilink"))                                  | Anatoly Sorokin                                                                   |
+| | Identity gates and generics in SBGN PD ([pdf](/Media:SBGN9PDGenerics.pdf "wikilink"))                                  | Anatoly Sorokin                                                                   |
 | 12:30pm – 1:30pm                                                                                                       | *Lunch*                                                                           |
 | 1:30pm – 3:00pm                                                                                                        | PD development *continued*                                                        | Chair: Stuart Moodie   |
 | 3:00pm – 3:15pm                                                                                                        | SBGN using rxcon and Biographer ([pdf](/Media:UlrikaPoster.pdf "wikilink"))       | Ulrike Münzner         |
 | 3:15pm – 3:30pm                                                                                                        | SBGN in CellDesigner ([pdf](/Media:SBGN9Celldesigner.pdf "wikilink"))             | Akira Funahashi        |
 | 3:30pm – 4:00pm                                                                                                        | *Coffee break*                                                                    |
 | 4:00pm – 6:30pm                                                                                                        | **The future of SBGN - lessons learned from SBGN Level 1**                        | Chair: Frank Bergmann  |
-| SBGN from the user's perspective ([pdf](/Media:JunkerSlides.pdf "wikilink"))                                           | Astrid Junker                                                                     |
-| SBGN in use ([pdf](/Media:SBGN9AlexanderSlides.pdf "wikilink"))                                                        | Alexander Mazein                                                                  |
-| Reillustrating Reactome ([pdf](/Media:SBGN9Reactome.pdf "wikilink"))                                                   | Robin Haw                                                                         |
-| Describing rule-based modeling: SBGN PD and SBGN ER ([pdf](/Media:blinov-sbgn-RB.pdf "wikilink"))                      | Michael Blinov                                                                    |
-| Apply SBGN AF in the LEGO project ([pdf](/Media:SBGN9HMSlides.pdf "wikilink"))                                         | Huaiyu Mi                                                                         |
-| Software for Graphical Notations in PathVisio and Lessons from its Usage ([pdf](/Media:augustinSlides.pdf "wikilink")) | Augustin Luna                                                                     |
+| | SBGN from the user's perspective ([pdf](/Media:JunkerSlides.pdf "wikilink"))                                           | Astrid Junker                                                                     |
+| | SBGN in use ([pdf](/Media:SBGN9AlexanderSlides.pdf "wikilink"))                                                        | Alexander Mazein                                                                  |
+| | Reillustrating Reactome ([pdf](/Media:SBGN9Reactome.pdf "wikilink"))                                                   | Robin Haw                                                                         |
+| | Describing rule-based modeling: SBGN PD and SBGN ER ([pdf](/Media:blinov-sbgn-RB.pdf "wikilink"))                      | Michael Blinov                                                                    |
+| | Apply SBGN AF in the LEGO project ([pdf](/Media:SBGN9HMSlides.pdf "wikilink"))                                         | Huaiyu Mi                                                                         |
+| | Software for Graphical Notations in PathVisio and Lessons from its Usage ([pdf](/Media:augustinSlides.pdf "wikilink")) | Augustin Luna                                                                     |
 | 8:00pm                                                                                                                 | *Dinner - Nelson Rm, St Leonards House*                                           |
 
 ### Wednesday May 01
@@ -53,27 +53,27 @@ Agenda
 | Time                                                                 | Topic                                                                                  | Speaker                |
 |----------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------|
 | 8:30am – 10:30am                                                     | **Proposals for SBGN Level 2**                                                         | Chair: Michael Blinov  |
-| Ideas for Level 2 ([pdf](/Media:SBGN9IdeasForLevel2.pdf "wikilink")) | Stuart Moodie                                                                          |
-| Ideas for Level ER ([pdf](/Media:SBGN9IdeasForER.pdf "wikilink"))    | Michael Blinov                                                                         |
+| | Ideas for Level 2 ([pdf](/Media:SBGN9IdeasForLevel2.pdf "wikilink")) | Stuart Moodie                                                                          |
+| | Ideas for Level ER ([pdf](/Media:SBGN9IdeasForER.pdf "wikilink"))    | Michael Blinov                                                                         |
 | 10:00am – 10:30am                                                    | *Morning tea*                                                                          |
 | 10:30am – 12:30pm                                                    | Discussion based on ideas from early morning session                                   | Chair: Huaiyu Mi       |
 | 12:30pm – 1:30pm                                                     | *Lunch*                                                                                |
 | 1:30pm – 3:30pm                                                      | Discussion based on ideas from early morning session *continued*                       | Chair: Katja Wengler   |
 | 3:30pm – 4:00pm                                                      | *Coffee break*                                                                         |
 | 4:00pm – 6:00pm                                                      | Discussion based on ideas from early morning session *continued*                       | Chair: *Katja Wengler* |
-| 7:30pm                                                               | *Dinner: [Wedgwood the Restaurant](http://www.sbgn.org/Events/SBGN-9#Workshop_Dinner)* |
+| 7:30pm                                                               | *Dinner: [Wedgwood the Restaurant](#workshop-dinner)* |
 
 ### Thursday May 02
 
 | Time                                                                                    | Topic                                                                                             | Speaker                 |
 |-----------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-------------------------|
 | 8:30am – 10:00am                                                                        | **LibSBGN - issues and milestone 3** ([pdf](/Media:LibSBGN_issues_and_milestone3.pdf "wikilink")) | Chair: Tobias Czauderna |
-| Exchanging rendering information with SBGN-ML ([pdf](/Media:SBGN9Frank.pdf "wikilink")) | Frank Bergmann                                                                                    |
-| Reactome and LibSBGN ([pdf](/Media:SBGN9David.pdf "wikilink"))                          | David Croft                                                                                       |
+| | Exchanging rendering information with SBGN-ML ([pdf](/Media:SBGN9Frank.pdf "wikilink")) | Frank Bergmann                                                                                    |
+| | Reactome and LibSBGN ([pdf](/Media:SBGN9David.pdf "wikilink"))                          | David Croft                                                                                       |
 | 10:00am – 10:30am                                                                       | *Morning tea*                                                                                     |
 | 10:30am – 12:30pm                                                                       | Funding - sustainability of SBGN                                                                  | Chair: Huaiyu Mi        |
-| Conclusions from discussions, closing remarks                                           | Chair: Falk Schreiber                                                                             |
-| Next SBGN meeting / HARMONY / COMBINE                                                   |
+| | Conclusions from discussions, closing remarks                                           | Chair: Falk Schreiber                                                                             |
+| | Next SBGN meeting / HARMONY / COMBINE                                                   |
 | 12:30pm                                                                                 | *Lunch*                                                                                           |
 
 Meeting Minutes
