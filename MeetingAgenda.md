@@ -71,7 +71,7 @@ Agenda for meeting of August 2011 (Mon Aug 22, 6 pm CEST)
 
 -   Milestone 2 Progress
     -   compartmentOrder
--   Extension documentation & demo: [SBGN-ML Extensions](/LibSBGN/SBGN-ML_Extensions "wikilink")
+-   Extension documentation & demo: [[SBGN-ML_Extensions]]
 -   Software support (Current status: [1](http://libsbgn.sourceforge.net/render_comparison/), [2](http://sysbioapps.dyndns.org/RenderComparison))
 -   Paper status
 -   COMBINE <http://co.mbine.org/events/COMBINE_2011/Agenda>
@@ -96,7 +96,7 @@ Agenda for meeting of May 2011
 -   Milestone 2 progress
     -   Validation
     -   AF test-cases
--   Review of [previous action items](/LibSBGN/MinutesApr2011#Action_items "wikilink")
+-   Review of [previous action items](MinutesApr2011#Action_items)
 -   Milestone 1 leftovers?
     -   When should we deal with submaps? (anything else missing? check bug tracker?) (Alice)
 -   Misc
@@ -141,7 +141,7 @@ Agenda for meeting of February-March 2011
 (Full text can be found on the mailinglist, see [Proposals 1-4](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn&max_rows=25&style=flat&viewmonth=201102&viewday=7) [Proposal 5](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn&max_rows=25&style=flat&viewmonth=201102&viewday=10))
 
 -   Roadmap planning
--   Validation rules and schematron: [ValidationRules](/LibSBGN/ValidationRules "wikilink")
+-   Validation rules and schematron: [[ValidationRules]]
 -   bug-tracker review: <https://sourceforge.net/tracker/?group_id=318225&atid=1338219>
 -   Next meeting & Harmony
 
@@ -225,7 +225,7 @@ Agenda for meeting of August 2010 (Mon 9 Aug, 8pm CEST)
 Agenda for meeting of July 2010 (Thu 8 Jul, 2pm CEST)
 -----------------------------------------------------
 
--   Review roadmap: [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap "wikilink")
+-   Review roadmap: [[SBGN-ML_Roadmap]]
 -   Plans for ICSB 2010
     -   [Combine meeting](http://sbml.org/Events/Forums/COMBINE_2010) (should we have a dedicated LibSBGN session?)
     -   SBGN poster??? (Is there one planned? If yes, should LibSBGN get mentioned on it?)
