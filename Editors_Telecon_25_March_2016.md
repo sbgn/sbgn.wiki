@@ -22,7 +22,7 @@ Agenda and Minutes
 
 ### SBOLv support
 
--   Proposals to AF changes: <http://www.sbgn.org/SBOLv_support>
+-   Proposals to AF changes: [[SBOLv_support]]
 -   Please review first.
 -   Get community feedback.
 
