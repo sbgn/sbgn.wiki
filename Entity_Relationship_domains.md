@@ -1,8 +1,3 @@
----
-title: Entity Relationship domains
-permalink: /Entity_Relationship_domains/
----
-
 Several proposals were presented by Mirit Aladjem, Stuart Moodie and Michael Blinov. The proposals were divided into "subdivision", where an entity glyph is made-up of several adjacent domains, and "enclosure", where an entity glyph contains the domains.
 
 The subdivision approach implies the existence of a particular domain, representing the whole protein. After discussing examples, it was recognized that a correct interpretation of such an entity would require pre-existing knowledge, and relied on arbitrary requirements difficult to implement (specific location of the generic domain, different fonts etc.).
