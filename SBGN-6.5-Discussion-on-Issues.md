@@ -1,8 +1,3 @@
----
-title: Discussion on Issues
-permalink: /Discussion_on_Issues/
----
-
 PD Issues Discussed at HARMONY 2011
 ===================================
 
