@@ -103,7 +103,7 @@ Should use the mt and ct Controlled Vocabularies to discriminate between otherwi
 
 In SBGN PD a number of controlled vocabularies have been defined, including the material type (mt) which defines the material of an EPN and the conceptual type (ct) which defines the conceptual role of the EPN. These are associated with the EPN inside a Unit of Information (UofI). In SBGN PD L1 V1.3 (the current version) the mt can be used to distinguish between otherwise identical macromolecule EPNs and likewise the ct discriminates between identical nucleic acid feature EPNs. However, the use of the UofI for this is problematic as the UofI was intended to provide annotation for an EPN.
 
-To resolve this situation we wanted to clarify the role of the mt/ct controlled vocabularies in identifying the EPN. Would it be better to ignore the mt/ct assignment when identifying an EPN and rely on different label names instead? The different cases, with mt/ct discrimination and without, are illustrated in the figure below. [|400px](/Image:mtctepnvote.png "wikilink")
+To resolve this situation we wanted to clarify the role of the mt/ct controlled vocabularies in identifying the EPN. Would it be better to ignore the mt/ct assignment when identifying an EPN and rely on different label names instead? The different cases, with mt/ct discrimination and without, are illustrated in the figure below. [|400px](/Image:mtctepnvote.png)
 
 ------------------------------------------------------------------------
 
@@ -123,7 +123,7 @@ There has been a proposal and much discussion on sbgn-discuss to change the Simp
 
 The diagram below presents the proposed new glyphs. The proposed replacement symbols for the Simple Chemical monomer and multimer glyphs are showed below as well as the cloned forms.
 
-[|400px](/Image:SimpleChemicalStadiumProposal.png "wikilink")
+[|400px](/Image:SimpleChemicalStadiumProposal.png)
 
 ------------------------------------------------------------------------
 
@@ -148,9 +148,9 @@ On reversible arcs
 
 One of the questions discussed at COMBINE 2010 (as in several past meetings) was the representations of reversible processes. In PD L1V1, the "production" node is overloaded, meaning only production for an irreversible reaction, but meaning production \*and\* consumption for a reversible reaction. Several solutions have been discussed to disentangle the glyphs. The current survey addresses two related issues: 1) the representation of the consumption. 2) the representation of reversible processes. Note that contrary to the questions discussed in previous surveys, there was no consensus reached in COMBINE2010. We therefore do not seek ratification of a solution by the community to be implemented immediately. Rather we would like the opinion of everyone for future developments.
 
-For a detailed presentation of the different solutions, see [here](/Events/SBGN-6/SBGN_languages_breakout_topics#Reversible_arc "wikilink")
+For a detailed presentation of the different solutions, see [here](/sbgn/sbgn/wiki/SBGN-6/SBGN_languages_breakout_topics#Reversible_arc)
 
-For the discussion about different solutions at HARMONY 2011, see [here](/Events/SBGN-6.5/SBGN_languages_breakout_topics#Reversible_arc "wikilink")
+For the discussion about different solutions at HARMONY 2011, see [here](/sbgn/sbgn/wiki/SBGN-6.5/SBGN_languages_breakout_topics#Reversible_arc)
 
 ------------------------------------------------------------------------
 
@@ -173,7 +173,7 @@ At the question "The solutions for the reversible processes that have been discu
 | Doubled arcs for reversible                         | 0     | 0%       |
 | Annotation in the process node                      | 0     | 0%       |
 
-Further discussion on that topic was held at [HARMONY 2011](http://www.sbgn.org/Events/SBGN-6.5/SBGN_languages_breakout_topics).
+Further discussion on that topic was held at [HARMONY 2011](/sbgn/sbgn/wiki/SBGN-6.5/SBGN_languages_breakout_topics).
 
 Multiplication of source and sink
 ---------------------------------
