@@ -21,7 +21,6 @@
   * [[Editors_Telecon_24_Mar_2014]]
   * [[Editors_Telecon_25_March_2016]]
   * [[Editors_Telecon_26_February_2016]]
-  * [[Editors_Telecon_26_Feburary_2016]]
   * [[Editors_Telecon_26_Jan_2012]]
   * [[Editors_Telecon_29_January_2016]]
   * [[Editors_Telecon_29_June_2015]]
