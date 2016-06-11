@@ -1,8 +1,5 @@
-[AF node survey](AF_node)
--------------------------------------
+## [AF node survey](AF_node)
 
-[AF phenotype survey](/AF_phenotype "wikilink")
------------------------------------------------
+## [AF phenotype survey](AF_phenotype)
 
-[AF SBOLv support](/SBOLv_support "wikilink")
----------------------------------------------
+## [AF SBOLv support](SBOLv_support)
