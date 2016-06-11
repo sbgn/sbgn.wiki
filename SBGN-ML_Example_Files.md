@@ -7,7 +7,7 @@ Glycolysis
 
 This example illustrates how SBGN can be used to describe metabolic pathways. [1]
 
-Download [glycolysis.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/glycolysis.sbgn)
+Download [glycolysis.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/glycolysis.sbgn)
 
 [thumb|center|529px](/Image:LibSBGN_Glycolysis.png")
 
@@ -16,7 +16,7 @@ Insulin-like Growth Factor (IGF) signalling
 
 This example shows the use of compartments and how details can be hidden by using a submap. The submap is shown in the next example. [1]
 
-Download [insulin-like_growth_factor_signaling.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/insulin-like_growth_factor_signaling.sbgn)
+Download [insulin-like_growth_factor_signaling.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/insulin-like_growth_factor_signaling.sbgn)
 
 [thumb|center|563px](/Image:LibSBGN_Insulin-like_Growth_Factor_signalling.png)
 
@@ -25,7 +25,7 @@ MAPK cascade
 
 A submap of the previous map showing the MAPK cascade. [1]
 
-Download [mapk_cascade.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/mapk_cascade.sbgn)
+Download [mapk_cascade.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/mapk_cascade.sbgn)
 
 [thumb|center|375px](/Image:LibSBGN_MAPK_cascade.png)
 
@@ -34,7 +34,7 @@ Neuronal/Muscle signalling
 
 A description of inter-cellular signalling using SBGN. [1]
 
-Download [neuronal_muscle_signalling.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/neuronal_muscle_signalling.sbgn)
+Download [neuronal_muscle_signalling.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/neuronal_muscle_signalling.sbgn)
 
 [thumb|center|455px](/Image:LibSBGN_Neuronal_Muscle_signalling.png)
 
@@ -43,7 +43,7 @@ Activated STAT1alpha induction of the IRF1 gene
 
 An example of gene regulation using logical operators. [1]
 
-Download [activated_stat1alpha_induction_of_the_irf1_gene.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/activated_stat1alpha_induction_of_the_irf1_gene.sbgn)
+Download [activated_stat1alpha_induction_of_the_irf1_gene.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/activated_stat1alpha_induction_of_the_irf1_gene.sbgn)
 
 [thumb|center|317px](/Image:LibSBGN_Activated_STAT1alpha_induction_of_the_IRF1_gene.png)
 
@@ -52,7 +52,7 @@ Central plant metabolism
 
 This is the representation of major parts of the central metabolism in monocotyledon plants. The information has been derived from the [MetaCrop](http://metacrop.ipk-gatersleben.de) [2] database, a manually curated repository of high quality information concerning the metabolism of crop plants. This includes pathways, reactions, locations, transport processes, and more.
 
-Download [central_plant_metabolism.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/tags/milestone1/example-files/central_plant_metabolism.sbgn)
+Download [central_plant_metabolism.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/central_plant_metabolism.sbgn)
 
 [thumb|center|663px](/Image:LibSBGN_Central_plant_metabolism_small.png)
 
