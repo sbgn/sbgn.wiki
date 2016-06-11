@@ -17,13 +17,13 @@ Agenda
 | Time             | Topic                                                                                                                       | Speaker                |
 |------------------|-----------------------------------------------------------------------------------------------------------------------------|------------------------|
 | 12:00pm – 1:00pm | *Lunch*                                                                                                                     |
-| 1:00pm – 1:30pm  | Welcome / Introduction ([pdf](/Media:SBGN9Intro.pdf "wikilink"))                                                            | Stuart Moodie          |
-| 1:30pm – 2:15pm  | SBGN overview and status update ([pdf](/Media:SBGN9updateAS.pdf "wikilink"))
+| 1:00pm – 1:30pm  | Welcome / Introduction ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9Intro.pdf))                                                            | Stuart Moodie          |
+| 1:30pm – 2:15pm  | SBGN overview and status update ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9updateAS.pdf))
 | |                    SBGN issues to discuss (community feedback)                                                                                  | Chair: Anatoly Sorokin |
-| 2:15pm – 2:30pm  | Status update: LibSBGN ([pdf](/Media:SBGN9libSBGN.pdf "wikilink")) and SBGN.org ([pdf](/Media:SBGN9Website.pdf "wikilink")) | Tobias Czauderna       |
-| 2:30pm – 3:30pm  | AF development - issues ([pdf](/Media:SBGN9AF.pdf "wikilink"))                                                              | Chair: Falk Schreiber  |
+| 2:15pm – 2:30pm  | Status update: LibSBGN ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9libSBGN.pdf)) and SBGN.org ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9Website.pdf)) | Tobias Czauderna       |
+| 2:30pm – 3:30pm  | AF development - issues ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9AF.pdf))                                                              | Chair: Falk Schreiber  |
 | 3:30pm – 4:00pm  | *Coffee break*                                                                                                              |
-| 4:00pm – 6:30pm  | ER development - issues and L1V2 ([pdf](/Media:SBGN9ERdevel.pdf "wikilink"))                                                | Chair: Anatoly Sorokin |
+| 4:00pm – 6:30pm  | ER development - issues and L1V2 ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9ERdevel.pdf))                                                | Chair: Anatoly Sorokin |
 | 8:00pm           | *Dinner - Abden Rm, Abden House*                                                                                            |
 
 ### Tuesday April 30
@@ -32,20 +32,20 @@ Agenda
 |------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|------------------------|
 | 8:30am – 10:00am                                                                                                       | ER development *continued*                                                        | Chair: Anatoly Sorokin |
 | 10:00am – 10:30am                                                                                                      | *Morning tea*                                                                     |
-| 10:30am – 12:30pm                                                                                                      | **PD development - issues and L1V2** ([pdf](/Media:SBGN9PDUpdate.pdf "wikilink")) | Chair: Stuart Moodie   |
-| | Identity gates and generics in SBGN PD ([pdf](/Media:SBGN9PDGenerics.pdf "wikilink"))                                  | Anatoly Sorokin                                                                   |
+| 10:30am – 12:30pm                                                                                                      | **PD development - issues and L1V2** ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9PDUpdate.pdf)) | Chair: Stuart Moodie   |
+| | Identity gates and generics in SBGN PD ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9PDGenerics.pdf))                                  | Anatoly Sorokin                                                                   |
 | 12:30pm – 1:30pm                                                                                                       | *Lunch*                                                                           |
 | 1:30pm – 3:00pm                                                                                                        | PD development *continued*                                                        | Chair: Stuart Moodie   |
-| 3:00pm – 3:15pm                                                                                                        | SBGN using rxcon and Biographer ([pdf](/Media:UlrikaPoster.pdf "wikilink"))       | Ulrike Münzner         |
-| 3:15pm – 3:30pm                                                                                                        | SBGN in CellDesigner ([pdf](/Media:SBGN9Celldesigner.pdf "wikilink"))             | Akira Funahashi        |
+| 3:00pm – 3:15pm                                                                                                        | SBGN using rxcon and Biographer ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/UlrikaPoster.pdf))       | Ulrike Münzner         |
+| 3:15pm – 3:30pm                                                                                                        | SBGN in CellDesigner ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9Celldesigner.pdf))             | Akira Funahashi        |
 | 3:30pm – 4:00pm                                                                                                        | *Coffee break*                                                                    |
 | 4:00pm – 6:30pm                                                                                                        | **The future of SBGN - lessons learned from SBGN Level 1**                        | Chair: Frank Bergmann  |
-| | SBGN from the user's perspective ([pdf](/Media:JunkerSlides.pdf "wikilink"))                                           | Astrid Junker                                                                     |
-| | SBGN in use ([pdf](/Media:SBGN9AlexanderSlides.pdf "wikilink"))                                                        | Alexander Mazein                                                                  |
-| | Reillustrating Reactome ([pdf](/Media:SBGN9Reactome.pdf "wikilink"))                                                   | Robin Haw                                                                         |
-| | Describing rule-based modeling: SBGN PD and SBGN ER ([pdf](/Media:blinov-sbgn-RB.pdf "wikilink"))                      | Michael Blinov                                                                    |
-| | Apply SBGN AF in the LEGO project ([pdf](/Media:SBGN9HMSlides.pdf "wikilink"))                                         | Huaiyu Mi                                                                         |
-| | Software for Graphical Notations in PathVisio and Lessons from its Usage ([pdf](/Media:augustinSlides.pdf "wikilink")) | Augustin Luna                                                                     |
+| | SBGN from the user's perspective ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/JunkerSlides.pdf))                                           | Astrid Junker                                                                     |
+| | SBGN in use ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9AlexanderSlides.pdf))                                                        | Alexander Mazein                                                                  |
+| | Reillustrating Reactome ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9Reactome.pdf))                                                   | Robin Haw                                                                         |
+| | Describing rule-based modeling: SBGN PD and SBGN ER ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/blinov-sbgn-RB.pdf))                      | Michael Blinov                                                                    |
+| | Apply SBGN AF in the LEGO project ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9HMSlides.pdf))                                         | Huaiyu Mi                                                                         |
+| | Software for Graphical Notations in PathVisio and Lessons from its Usage ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/augustinSlides.pdf)) | Augustin Luna                                                                     |
 | 8:00pm                                                                                                                 | *Dinner - Nelson Rm, St Leonards House*                                           |
 
 ### Wednesday May 01
@@ -53,8 +53,8 @@ Agenda
 | Time                                                                 | Topic                                                                                  | Speaker                |
 |----------------------------------------------------------------------|----------------------------------------------------------------------------------------|------------------------|
 | 8:30am – 10:30am                                                     | **Proposals for SBGN Level 2**                                                         | Chair: Michael Blinov  |
-| | Ideas for Level 2 ([pdf](/Media:SBGN9IdeasForLevel2.pdf "wikilink")) | Stuart Moodie                                                                          |
-| | Ideas for Level ER ([pdf](/Media:SBGN9IdeasForER.pdf "wikilink"))    | Michael Blinov                                                                         |
+| | Ideas for Level 2 ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9IdeasForLevel2.pdf)) | Stuart Moodie                                                                          |
+| | Ideas for Level ER    | Michael Blinov                                                                         |
 | 10:00am – 10:30am                                                    | *Morning tea*                                                                          |
 | 10:30am – 12:30pm                                                    | Discussion based on ideas from early morning session                                   | Chair: Huaiyu Mi       |
 | 12:30pm – 1:30pm                                                     | *Lunch*                                                                                |
@@ -67,9 +67,9 @@ Agenda
 
 | Time                                                                                    | Topic                                                                                             | Speaker                 |
 |-----------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-------------------------|
-| 8:30am – 10:00am                                                                        | **LibSBGN - issues and milestone 3** ([pdf](/Media:LibSBGN_issues_and_milestone3.pdf "wikilink")) | Chair: Tobias Czauderna |
-| | Exchanging rendering information with SBGN-ML ([pdf](/Media:SBGN9Frank.pdf "wikilink")) | Frank Bergmann                                                                                    |
-| | Reactome and LibSBGN ([pdf](/Media:SBGN9David.pdf "wikilink"))                          | David Croft                                                                                       |
+| 8:30am – 10:00am                                                                        | **LibSBGN - issues and milestone 3** ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/LibSBGN_issues_and_milestone3.pdf)) | Chair: Tobias Czauderna |
+| | Exchanging rendering information with SBGN-ML ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9Frank.pdf)) | Frank Bergmann                                                                                    |
+| | Reactome and LibSBGN ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-9/SBGN9David.pdf))                          | David Croft                                                                                       |
 | 10:00am – 10:30am                                                                       | *Morning tea*                                                                                     |
 | 10:30am – 12:30pm                                                                       | Funding - sustainability of SBGN                                                                  | Chair: Huaiyu Mi        |
 | | Conclusions from discussions, closing remarks                                           | Chair: Falk Schreiber                                                                             |
