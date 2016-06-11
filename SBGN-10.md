@@ -31,14 +31,14 @@ Agenda
 |-----------------------------|--------------------------------------------------------------------------------------------------|------------------|
 | 08:00                       | **Breakfast**                                                                                    |                  |
 | 08:30                       | **Welcome/Introduction**                                                                         | Huaiyu Mi        |
-| 08:45                       | **SBGN Overview and Status** ([pdf](/SBGN_overview.pdf))                   | Falk Schreiber   |
+| 08:45                       | **SBGN Overview and Status** ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-10/SBGN_overview.pdf))                   | Falk Schreiber   |
 | 09:15                       | **Issues to discuss**                                                                            |                  |
-| 09:30 - 10:00               | **Update on PD Specification L1V2** ([pdf](/PD_update.pdf))         | Stuart Moodie    |
+| 09:30 - 10:00               | **Update on PD Specification L1V2** ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-10/PD_update.pdf))         | Stuart Moodie    |
 | 10:00 - 10:30               | **Coffee break**                                                                                 |                  |
 | 10:30 - 12:30               | **PD Specification L1V2 discussion**                                                             |                  |
 | 12:30 - 14:00               | **Lunch**                                                                                        |                  |
-| 14:00 - 14:30               | **Introduction of DiseaseMap Project** ([pdf](/DiseaseMap.pdf)) | Alexander Mazein |
-| 14:30 - 15:00               | **Visualization of Rule-Base Modeling** ([pdf](/Visualization_of_Rule-Base_Modeling.pdf))             | Michale Blinov   |
+| 14:00 - 14:30               | **Introduction of DiseaseMap Project** ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-10/DiseaseMap.pdf)) | Alexander Mazein |
+| 14:30 - 15:00               | **Visualization of Rule-Base Modeling** ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-10/Visualization_of_Rule-Base_Modeling.pdf))             | Michale Blinov   |
 | 15:00 - 15:50               | **PD Specification L2**                                                                          |                  |
 | | -generic / protein families |                                                                                                  |
 | | -style sheets               |                                                                                                  |
@@ -51,14 +51,14 @@ Agenda
 | Time                                                                                                 | Topic                                                                                           | Speaker          |
 |------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|------------------|
 | 08:00                                                                                                | **Breakfast**                                                                                   |                  |
-| 08:30 - 09:15                                                                                        | **Reactome and SBGN** ([pdf](/Reactome.pdf))                              | Robin Haw        |
-| 09:15 - 10:00                                                                                        | **SBOL Visual** ([pdf](/SBOL_Visual_Presentation.pdf))                 | Jacqueline Quinn |
+| 08:30 - 09:15                                                                                        | **Reactome and SBGN** ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-10/Reactome.pdf))                              | Robin Haw        |
+| 09:15 - 10:00                                                                                        | **SBOL Visual** ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-10/SBOL_Visual_Presentation.pdf))                 | Jacqueline Quinn |
 | 10:00 - 10:30                                                                                        | **PD Specification L1V2 (cont.)**                                                               | Stuart Moodie    |
 | 10:30 - 10:45                                                                                        | **Coffee break**                                                                                |                  |
-| 10:45 - 11:15                                                                                        | **SBGN-AF representation of LEGO** ([pdf](/LEGO_presentation.pdf)) | Huaiyu Mi        |
+| 10:45 - 11:15                                                                                        | **SBGN-AF representation of LEGO** ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-10/LEGO_presentation.pdf)) | Huaiyu Mi        |
 | 11:15 - 11:45                                                                                        | **AF Specification L1V2**                                                                       | Huaiyu Mi        |
 | 11:45 - 12:30                                                                                        | **Mapping SBGN to BioPAX**                                                                      |                  |
-| | - CellDesigner to BioPAX conversion ([pdf](/CellDesigner_to_BioPAX_conversion.pdf)) | Anushya Muruganujan                                                                             |
+| | - CellDesigner to BioPAX conversion ([pdf](https://github.com/sbgn/wiki-files/raw/master/sbgn-10/CellDesigner_to_BioPAX_conversion.pdf)) | Anushya Muruganujan                                                                             |
 | | - Discussion                                                                                         |                                                                                                 |
 | 12:30 - 13:40                                                                                        | **Lunch**                                                                                       |                  |
 | 13:45 - 15:30                                                                                        | **ER Specification L1V2**                     | Anatoly Sorokin  |
