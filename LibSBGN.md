@@ -1,7 +1,7 @@
 Download
 --------
 
-Please also see the [Release Notes](/LibSBGN/Release_Notes "wikilink")
+Please also see the [Release Notes](/LibSBGN/Release_Notes)
 
 -   [libsbgn-milestone2.zip](http://sourceforge.net/projects/libsbgn/files/libsbgn-milestone2.zip/download)
 -   [libsbgn-milestone2.tar.gz](http://sourceforge.net/projects/libsbgn/files/libsbgn-milestone2.tar.gz/download)
@@ -16,7 +16,7 @@ For more information, refer to the page dedicated to this [exchange format](/Lib
 The LibSBGN library
 -------------------
 
-LibSBGN is a library that deals with [SBGN maps](/Main_Page "wikilink"). It features:
+LibSBGN is a library that deals with [SBGN maps](/Home). It features:
 
 -   Reading / writing the SBGN-ML file format
 -   Validation (of semantical and syntactical correctness) See [ValidationEntryPage](/LibSBGN/ValidationEntryPage "wikilink")
@@ -50,25 +50,25 @@ The LibSBGN Development Process
 
 We're currently defining the [exchange format](/LibSBGN/Exchange_Format "wikilink"). To see what was discussed in the past, see [OnlineMeetings\#Past Meetings](/LibSBGN/OnlineMeetings#Past_Meetings "wikilink") and the [mailing list](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn) hosted in the SBGN SourceForge project
 
-We hold semi-monthly online meetings. For information about past and future meetings, see: [OnlineMeetings](/LibSBGN/OnlineMeetings "wikilink"). For the latest information about upcoming meetings, please contact the mailing list. We also have live discussions bi-annually at [COMBINE and HARMONY](http://co.mbine.org/events):
+We hold semi-monthly online meetings. For information about past and future meetings, see: [OnlineMeetings](/LibSBGN/OnlineMeetings). For the latest information about upcoming meetings, please contact the mailing list. We also have live discussions bi-annually at [COMBINE and HARMONY](http://co.mbine.org/events):
 
 -   [COMBINE 2012](http://co.mbine.org/events/COMBINE_2012)
 -   [HARMONY 2012](http://www.co.mbine.org/events/HARMONY_2012)
 
-Implementation plan: [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap "wikilink")
+Implementation plan: [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap)
 
 The development of LibSBGN is articulated around a number of online tools (mostly hosted on SourceForge):
 
 -   the [svn repository](https://sourceforge.net/scm/?type=svn&group_id=318225)
--   the [bug tracker](https://sourceforge.net/tracker/?group_id=318225&atid=1338219) (See also: [bug tracker FAQ](/LibSBGN/Bug_Tracker_FAQ "wikilink"))
+-   the [bug tracker](https://sourceforge.net/tracker/?group_id=318225&atid=1338219) (See also: [bug tracker FAQ](/LibSBGN/Bug_Tracker_FAQ))
 -   the [mailing list](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn)
 
 Software Support
 ================
 
-LibSBGN is being adopted by a number of tools. For an up-to-date list, see [ClientTools](/LibSBGN/ClientTools "wikilink"). To see how these tools render SBGN-ML files, see our [render comparison](http://libsbgn.sourceforge.net/render_comparison/) page.
+LibSBGN is being adopted by a number of tools. For an up-to-date list, see [ClientTools](/LibSBGN/ClientTools). To see how these tools render SBGN-ML files, see our [render comparison](http://libsbgn.sourceforge.net/render_comparison/) page.
 
 Example Files
 =============
 
-Some example files created with LibSBGN can be found here: [SBGN-ML Example Files](/LibSBGN/SBGN-ML_Example_Files "wikilink").
+Some example files created with LibSBGN can be found here: [SBGN-ML Example Files](/LibSBGN/SBGN-ML_Example_Files).
