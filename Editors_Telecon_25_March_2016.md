@@ -22,7 +22,7 @@ Agenda and Minutes
 
 ### SBOLv support
 
--   Proposals to AF changes: [[SBOLv_support]]
+-   Proposals to AF changes: [[SBOLv support]]
 -   Please review first.
 -   Get community feedback.
 
