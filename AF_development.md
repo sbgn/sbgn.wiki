@@ -2,4 +2,4 @@
 
 ## [AF phenotype survey](AF_phenotype)
 
-## [AF SBOLv support](SBOLv_support)
+## [AF SBOLv support](SBOLv-support)
