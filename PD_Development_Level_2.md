@@ -11,7 +11,7 @@ This page serves as a portal to the discussions towards the development of SBGN 
 ## Process viewed as Petri-Nets
 ----------------------------
 
-1) Overload of production and reversible arcs is a long standing issue in PD Level 1. This has led to numerous discussions and a vote. [various solutions](/Events/SBGN-6/SBGN_languages_breakout_topics#Reversible_arc) were explored, then the [spectrum of possibilities](/Events/SBGN-6.5/SBGN_languages_breakout_topics#Reversible_arc) expanded further. We had a [PD_development\#On_reversible_arcs](/PD_development#On_reversible_arcs) that only excluded the use of doubled arcs, and annotation of the node.
+1) Overload of production and reversible arcs is a long standing issue in PD Level 1. This has led to numerous discussions and a vote. [various solutions](/sbgn/sbgn/wiki/Events/SBGN-6/SBGN_languages_breakout_topics#Reversible_arc) were explored, then the [spectrum of possibilities](/Events/SBGN-6.5/SBGN_languages_breakout_topics#Reversible_arc) expanded further. We had a [PD_development\#On_reversible_arcs](/PD_development#On_reversible_arcs) that only excluded the use of doubled arcs, and annotation of the node.
 
 2) SBGN PD started from the CellDesigner notation, that only contained one type of nodes. The process node was added on top of the transition arc, to avoid misunderstanding regarding left and right in case of reversible arcs and to provide anchors for the modulatory arcs. It resulted in a bipartite graph.
 
