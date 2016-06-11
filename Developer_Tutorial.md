@@ -8,14 +8,14 @@ Preparation
 
 To use this tutorial, you'll need to obtain LibSBGN. There are three ways to do so:
 
-1.  Obtain a release from [1](https://sourceforge.net/projects/libsbgn/files/)
-2.  [Developer Tutorial Ant](/LibSBGN/Developer_Tutorial_Ant "wikilink"): compile it from source (using Ant)
-3.  [Developer Tutorial Eclipse](/LibSBGN/Developer_Tutorial_Eclipse "wikilink"): compile it from source (using Eclipse)
+1.  Obtain a release from [here](https://github.com/sbgn/libsbgn/releases)
+2.  [[Developer_Tutorial_Ant]]: compile it from source (using Ant)
+3.  [[Developer_Tutorial_Eclipse]]: compile it from source (using Eclipse)
 
 Reading SBGN-ML files in Java
 -----------------------------
 
-Here follows a snippet of Java code that shows how to read an SBGN-ML file. This uses the file "adh.sbgn" as input file, which you can download here: [adh.sbgn](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/test-files/adh.sbgn)
+Here follows a snippet of Java code that shows how to read an SBGN-ML file. This uses the file "adh.sbgn" as input file, which you can download here: [adh.sbgn](https://github.com/sbgn/libsbgn/raw/master/test-files/PD/adh.sbgn)
 
 `// our sbgn-ml file goes in "f"`
 `File f = new File ("../test-files/adh.sbgn");`
@@ -43,7 +43,7 @@ Here follows a snippet of Java code that shows how to read an SBGN-ML file. This
 `   System.out.println (" Arc with class " + a.getClazz());`
 `}`
 
-(See [ReadExample.java](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/org.sbgn/examples/org/sbgn/ReadExample.java))
+(See [ReadExample.java](https://github.com/sbgn/libsbgn/blob/master/org.sbgn/examples/org/sbgn/ReadExample.java))
 
 This will produce the following output:
 
@@ -92,7 +92,7 @@ Example code for writing an SBGN file:
 `// now write everything to disk`
 `SbgnUtil.writeToFile(sbgn, f);`
 
-(See [WriteExample.java](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/org.sbgn/examples/org/sbgn/WriteExample.java))
+(See [WriteExample.java](https://github.com/sbgn/libsbgn/blob/master/org.sbgn/examples/org/sbgn/WriteExample.java))
 
 This will produce an SBGN-ML document called "test-output.sbgn", containing a single Glyph. In XML it look like this:
 
@@ -108,7 +108,7 @@ This will produce an SBGN-ML document called "test-output.sbgn", containing a si
 Validating SBGN-ML files in Java
 --------------------------------
 
-Validating a file is very simple, see the snippet below. To run this, you need to download a copy of [SBGN.xsd](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/resources/SBGN.xsd)
+Validating a file is very simple, see the snippet below. To run this, you need to download a copy of [SBGN.xsd](https://github.com/sbgn/libsbgn/blob/master/resources/SBGN.xsd)
 
 Note that this validation is not comprehensive: it checks only for certain kinds of errors, but a passed validation does not guarantee that your diagram is fully SBGN compliant.
 
@@ -121,19 +121,19 @@ Note that this validation is not comprehensive: it checks only for certain kinds
 `else`
 `   System.out.println ("Validation failed");`
 
-If validation didn't succeed, the method isValid() will return false and an error message will be printed to the standard error stream. See also: [ValidationExample.java](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/org.sbgn/examples/org/sbgn/ValidationExample.java)
+If validation didn't succeed, the method isValid() will return false and an error message will be printed to the standard error stream. See also: [ValidationExample.java](https://github.com/sbgn/libsbgn/blob/master/org.sbgn/examples/org/sbgn/ValidationExample.java)
 
 LibSBGN for C++ developers
 ==========================
 
-A tutorial for C++ developers can be found [here](/LibSBGN/Developer_Tutorial_C++ "wikilink").
+A tutorial for C++ developers can be found at [[Developer_Tutorial_C++]].
 
 Writing extensions
 ==================
 
-For information about how to extend LibSBGN for arbitrary data, please see [SBGN-ML Extensions](/LibSBGN/SBGN-ML_Extensions "wikilink").
+For information about how to extend LibSBGN for arbitrary data, please see [[SBGN-ML_Extensions]].
 
 Where to go from here
 =====================
 
-If you have further questions after reading this, you can always contact the mailinglist at sbgn-libsbgn@lists.sourceforge.net
+If you have further questions after reading this, you can always contact the mailing-list at sbgn-libsbgn@lists.sourceforge.net
