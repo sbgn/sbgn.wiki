@@ -9,7 +9,7 @@ This example illustrates how SBGN can be used to describe metabolic pathways. [1
 
 Download [glycolysis.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/glycolysis.sbgn)
 
-[thumb|center|529px](/Image:LibSBGN_Glycolysis.png")
+[thumb|center|529px](/sbgn/sbgn/wiki-files/master/SBGN_ML_Example_Files/LibSBGN_Glycolysis.png")
 
 Insulin-like Growth Factor (IGF) signalling
 -------------------------------------------
