@@ -18,7 +18,7 @@ This example shows the use of compartments and how details can be hidden by usin
 
 Download [insulin-like_growth_factor_signaling.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/insulin-like_growth_factor_signaling.sbgn)
 
-[thumb|center|563px](/Image:LibSBGN_Insulin-like_Growth_Factor_signalling.png)
+[thumb|center|563px](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/LibSBGN_Insulin-like_Growth_Factor_signalling.png)
 
 MAPK cascade
 ------------
@@ -27,7 +27,7 @@ A submap of the previous map showing the MAPK cascade. [1]
 
 Download [mapk_cascade.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/mapk_cascade.sbgn)
 
-[thumb|center|375px](/Image:LibSBGN_MAPK_cascade.png)
+[thumb|center|375px](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/LibSBGN_MAPK_cascade.png)
 
 Neuronal/Muscle signalling
 --------------------------
@@ -36,7 +36,7 @@ A description of inter-cellular signalling using SBGN. [1]
 
 Download [neuronal_muscle_signalling.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/neuronal_muscle_signalling.sbgn)
 
-[thumb|center|455px](/Image:LibSBGN_Neuronal_Muscle_signalling.png)
+[thumb|center|455px](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/LibSBGN_Neuronal_Muscle_signalling.png)
 
 Activated STAT1alpha induction of the IRF1 gene
 -----------------------------------------------
@@ -45,7 +45,7 @@ An example of gene regulation using logical operators. [1]
 
 Download [activated_stat1alpha_induction_of_the_irf1_gene.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/activated_stat1alpha_induction_of_the_irf1_gene.sbgn)
 
-[thumb|center|317px](/Image:LibSBGN_Activated_STAT1alpha_induction_of_the_IRF1_gene.png)
+[thumb|center|317px](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/LibSBGN_Activated_STAT1alpha_induction_of_the_IRF1_gene.png)
 
 Central plant metabolism
 ------------------------
@@ -54,9 +54,9 @@ This is the representation of major parts of the central metabolism in monocotyl
 
 Download [central_plant_metabolism.sbgn](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/central_plant_metabolism.sbgn)
 
-[thumb|center|663px](/Image:LibSBGN_Central_plant_metabolism_small.png)
+[thumb|center|663px](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/LibSBGN_Central_plant_metabolism_small.png)
 
-[Full resolution‎](http://www.sbgn.org/images/8/80/LibSBGN_Central_plant_metabolism.png) (5,891 × 3,791 pixels, file size: 1.46 MB)
+[Full resolution‎](https://raw.githubusercontent.com/sbgn/wiki-files/master/SBGN_ML_Example_Files/LibSBGN_Central_plant_metabolism.png) (5,891 × 3,791 pixels, file size: 1.46 MB)
 
 References
 ----------
