@@ -1,8 +1,3 @@
----
-title: Documentation votes
-permalink: /Documentation_votes/
----
-
 Creating groups in SBGN maps
 ----------------------------
 
