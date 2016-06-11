@@ -18,7 +18,7 @@ Proposal:
 -   Black dot and AND are equivalent (black dot is a stereotype).
 -   Remove the black dot in the association/dissociation arc in PD.
 
-<img src="AND_black_dot.png" title="AND_black_dot.png" alt="AND_black_dot.png" width="600" />
+![AND_black_dot](https://raw.githubusercontent.com/sbgn/wiki-files/master/sbolv_support/AND_black_dot.png){: .center-image }
 
 NLN: I think we do not need the black dot at all. Two influences merging would be synonymous with AND. If OR, the influences must be kept separate.
 
