@@ -1,9 +1,8 @@
-AF nodes
---------
+## AF nodes
 
 Since the release of SBGN Activity Flow Level 1 specification, we have received some feedback, particularly about the biological activity glyph. Many of the concerns are reasonable (see details below).
 
-In April 2009, we conducted a poll on the topic. The SBGN AF Level 1 specification was drafted based on the outcome of the poll. Unfortunately, due to a glitch in the SBGN discussion list, some of our members did not receive the message and failed to participate in the poll. As a result, we had very few people voted in the poll. Many of the feedback came after the poll was closed and even after the specification was released. We would like to re-open the discussion in order to ensure that the specification will be supported by the community. The [proposals](/Media:_AF_proposals.pdf "wikilink") were presented at the COMBINE Workshop in last October.
+In April 2009, we conducted a poll on the topic. The SBGN AF Level 1 specification was drafted based on the outcome of the poll. Unfortunately, due to a glitch in the SBGN discussion list, some of our members did not receive the message and failed to participate in the poll. As a result, we had very few people voted in the poll. Many of the feedback came after the poll was closed and even after the specification was released. We would like to re-open the discussion in order to ensure that the specification will be supported by the community. The [proposals](https://github.com/sbgn/wiki-files/raw/master/AF_node/AF_proposals.pdf) were presented at the COMBINE Workshop in last October.
 
 One consensus we have reached is that AF is about influences among the activities, therefore the nodes in AF diagram should represent activities rather than entities. The problem arises when one wants to decorate the activity node to display the type of entity that the activity comes from.
 
@@ -15,9 +14,9 @@ The goal is to create biological activity nodes that are
 
 ### Current specification
 
--   [The activity node](/Media:_Current_AN.png‎ "wikilink") is represented by a rectangle.
--   [Entity decorationuses](/Media:_Current_Dec.png‎ "wikilink") unit of information to indicate the type of entity where the activity comes.
--   Examples: [EGFR](/Media:_Current_egfr.png "wikilink"); [PPAR](/Media:_Current_PPAR.png "wikilink"); [TGF-beta](/Media:_Current_TGFbeta.png "wikilink")
+-   [The activity node](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_node/Current_AN.png) is represented by a rectangle.
+-   [Entity decorationuses](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_node/Current_Dec.png‎) unit of information to indicate the type of entity where the activity comes.
+-   Examples: [EGFR](/Media:_Current_egfr.png "wikilink"); [PPAR](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_node/Current_PPAR.png); [TGF-beta](https://raw.githubusercontent.com/sbgn/wiki-files/master/AF_node/Current_TGFbeta.png)
 -   *Advantages*: It is ontologically correct to use a unique glyph to represent biological activity, which is an occurrent.
 -   *Disadvantages*: The unit of information decoration can be too small to differentiate, e.g., a macromolecule vs a nucleic acid feature or a complex. It can be useless when the node itself is small in a very large map.
 
