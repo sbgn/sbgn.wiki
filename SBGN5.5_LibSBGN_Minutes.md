@@ -52,7 +52,7 @@ Human readable description
 
 a wiki page on how the format works, why some choices where made, what doesn't quite work yet, etc.
 
-cf. [Exchange Format](/LibSBGN/Exchange_Format "wikilink")
+cf. [[Exchange_Format]]
 
 Who did what and when
 =====================
@@ -68,7 +68,7 @@ There was a lot of changes between the draft obtained at the end of day 1 and th
 Summary of the issues covered
 =============================
 
-cf. Wiki page [Exchange Format](/LibSBGN/Exchange_Format "wikilink")
+cf. Wiki page [[Exchange_Format]]
 
 SECTION 1-4 SCOPE, PURPOSE, BASIC REQUIREMENTS, IMPLEMENTATION
 --------------------------------------------------------------
@@ -128,7 +128,7 @@ Next actions?
 
 Live meeting: remote conference with people who missed SBGN5.5?
 
--   What should be on the agenda? cf [MeetingAgenda](/LibSBGN/MeetingAgenda "wikilink")
+-   What should be on the agenda? cf [[MeetingAgenda]]
 -   When is a convenient time? (Martijn set up a Doodle to pick a date)
 -   What tool should be used to communicate? (Dagmar suggested <http://evo.caltech.edu/evoGate/> )
 
