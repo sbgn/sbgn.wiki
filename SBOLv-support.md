@@ -18,7 +18,7 @@ Proposal:
 -   Black dot and AND are equivalent (black dot is a stereotype).
 -   Remove the black dot in the association/dissociation arc in PD.
 
-![AND_black_dot](https://raw.githubusercontent.com/sbgn/wiki-files/master/sbolv_support/AND_black_dot.png){: .center-image }
+![AND_black_dot](https://raw.githubusercontent.com/sbgn/wiki-files/master/sbolv_support/AND_black_dot.png)
 
 NLN: I think we do not need the black dot at all. Two influences merging would be synonymous with AND. If OR, the influences must be kept separate.
 
@@ -28,7 +28,7 @@ Note: when this proposal is coupled with the “influence on influence”, we en
 
 SBOLv sometimes draws arcs regulating arcs, such as the inhibition arc from IPTG in the diagram below.
 
-<img src="SBOL_example_arc_to_arc.png" title="SBOL_example_arc_to_arc.png" alt="SBOL_example_arc_to_arc.png" width="600" />
+![arc_to_arc](https://raw.githubusercontent.com/sbgn/wiki-files/master/sbolv_support/SBOL_example_arc_to_arc.png)
 
 Rational:
 
@@ -47,7 +47,7 @@ NLN: But ER arcs are different ... So are PD ones. And their nodes.
 
 Proposal: Allow arcs to target to other arcs in AF (maybe PD later). This is currently supported in SBGN-ED
 
-<img src="Arc_regulates_arc.png" title="Arc_regulates_arc.png" alt="Arc_regulates_arc.png" width="250" />
+![arc_regulates_arc](https://raw.githubusercontent.com/sbgn/wiki-files/master/sbolv_support/Arc_regulates_arc.png)
 
 NLN: Yes, but we need to be clear on the semantic, and for each “influence on influence”, we need to provide a traduction in “clean AF”. They can all be translated into logical combination. For instance “A stimulates B and C inhibits this stimulation”, is equivalent to “A AND NOT C stimulates B”
 
@@ -63,4 +63,6 @@ Allow branching arcs visually, but they can be two closely aligned arcs (overlap
 
 Allow branching of arcs.
 
-<img src="Branching_arcs.png" title="Branching_arcs.png" alt="Branching_arcs.png" width="250" />
+![branching_arc](https://raw.githubusercontent.com/sbgn/wiki-files/master/sbolv_support/Branching_arcs.png)
+
+
