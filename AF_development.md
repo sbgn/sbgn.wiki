@@ -1,4 +1,4 @@
-[AF node survey](/AF_node "wikilink")
+[AF node survey](AF_node)
 -------------------------------------
 
 [AF phenotype survey](/AF_phenotype "wikilink")
