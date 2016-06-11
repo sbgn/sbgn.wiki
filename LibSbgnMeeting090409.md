@@ -7,9 +7,9 @@ Present: Huaiyu Mi, Yukiko Matsuoka, Stuart Moodie, Alice Villeger, Frank Bergma
 
 Whiteboard notes from libSBGN meeting Waiheke Island 9 April 2009:
 
-[media:libSBGNMtngWhiteboard1.pdf](/sbgn/wiki-files/blob/master/LibSbgnMeeting090409/LibSBGNMtngWhiteboard1.pdf)
+[libSBGNMtngWhiteboard1.pdf](/sbgn/wiki-files/blob/master/LibSbgnMeeting090409/LibSBGNMtngWhiteboard1.pdf)
 
-[media:libSBGNMtngWhiteboard2.pdf](sbgn/wiki-files/blob/master/LibSbgnMeeting090409/LibSBGNMtngWhiteboard2.pdf)
+[libSBGNMtngWhiteboard2.pdf](sbgn/wiki-files/blob/master/LibSbgnMeeting090409/LibSBGNMtngWhiteboard2.pdf)
 
 First task was to establish a features/wishlist, which was written on the whiteboard exactly as follows:
 
