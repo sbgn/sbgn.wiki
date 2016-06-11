@@ -1,8 +1,8 @@
 Validation Topics
 -----------------
 
--   List of current rules: [ValidationRules](/LibSBGN/ValidationRules "wikilink")
--   Currently, libSBGN rules are written in Schematron. See [SchematronHowto](/LibSBGN/SchematronHowto "wikilink")
+-   List of current rules: [[ValidationRules]]
+-   Currently, libSBGN rules are written in Schematron. See [[SchematronHowto]]
 
 Syntax for @see Entries
 -----------------------
