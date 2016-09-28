@@ -1,1 +1,0 @@
-See [Software Support](http://sbgn.github.io/sbgn/docs/software_support/) page.
