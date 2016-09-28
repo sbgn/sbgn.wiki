@@ -7,29 +7,30 @@ XML
 ---
 
 Here is an example of what an extension looks like in XML:
-
+```
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-`   `<sbgn ns="http://sbgn.org/libsbgn/0.2">
-`       `<map language="process description">
-`           `<extension>
-`           `<renderInformation id="example" programName="SBML Layout" programVersion="3.0"
+   <sbgn ns="http://sbgn.org/libsbgn/0.2">
+       <map language="process description">
+           <extension>
+           <renderInformation id="example" programName="SBML Layout" programVersion="3.0"
              ns="http://projects.eml.org/bcb/sbml/render/level2">
-`               `<listOfColorDefinitions>
-`               `<colorDefinition id="yelloComp" value="#ffffccff" />
-`               ...`
-`               `</listOfColorDefinitions>
-`               ...`
-`           `</renderInformation>
-`       `</extension>
-
--   Complete sample sbgn-ml that uses extensions to store color gradients: [1](http://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/test-files/PD/neuronal_muscle_signalling_color.sbgn)
--   For more information about this format see the renderInformation description here: [2](http://sbml.org/Community/Wiki/SBML_Level_3_Proposals/Rendering)
+               <listOfColorDefinitions>
+               <colorDefinition id="yelloComp" value="#ffffccff" />
+               ...
+               </listOfColorDefinitions>
+               ...
+           </renderInformation>
+           </extension>
+           ...
+```
+-   Complete sample sbgn-ml that uses extensions to store color gradients: http://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/test-files/PD/neuronal_muscle_signalling_color.sbgn
+-   For more information about this format see the renderInformation description here: http://sbml.org/Community/Wiki/SBML_Level_3_Proposals/Rendering
 
 Java
 ----
 
 In order to read the above file it suffices to iterate through the elements like this:
-
+```
             Map map = diagram.getMap();
             Extension ex = map.getExtension();
 
@@ -93,20 +94,21 @@ In order to read the above file it suffices to iterate through the elements like
                     }
                 }
             }
+```
 
-You can attach arbitrary XML to an existing Sbgn document, by adding org.w3c.dom.Element's
+You can attach arbitrary XML to an existing SBGN document, by adding org.w3c.dom.Element's
+```
+Extension ext = new Extension();
+glyph.setExtension(ext);
 
-`   Extension ext = new Extension();`
-`   glyph.setExtension(ext);`
-`       `
-`   DocumentBuilderFactory dbf = DocumentBuilderFactory.newInstance();`
-`   DocumentBuilder db = dbf.newDocumentBuilder();`
-`   Document doc = db.newDocument();`
-`       `
-`   Element elt = doc.createElementNS(NAMESPACE, LOCALNAME);`
-`   elt.setPrefix(PREFIX);`
-`   elt.setAttribute(name, value);`
-`       `
-`   ext.getAny().add(elt);`
+DocumentBuilderFactory dbf = DocumentBuilderFactory.newInstance();
+DocumentBuilder db = dbf.newDocumentBuilder();
+Document doc = db.newDocument();
 
--   Complete code demo in Java: [3](https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/org.sbgn/test/org/sbgn/ExtensionDemo.java)
+Element elt = doc.createElementNS(NAMESPACE, LOCALNAME);
+elt.setPrefix(PREFIX);
+elt.setAttribute(name, value);
+
+ext.getAny().add(elt);
+```
+-   Complete code demo in Java: https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/org.sbgn/test/org/sbgn/ExtensionDemo.java
