@@ -3,22 +3,22 @@ This wiki is for the development of the Systems Biology Graphical Notation (SBGN
 ## SBGN-ML Format
 * [[Exchange_Format]] : Description of SBGN-ML format and elements
 * [[SBGN-ML_Example_Files]] : Example files
-* [[Nomenclature]] : General nomenclature with SBGN
+* [[SBGN-ML_Extensions]] : Extension information
+* [[Nomenclature]] : General nomenclature using SBGN
 * [[Release_Notes]] : Specification release notes
+
+## Libraries
+* [[LibSBGN]] : java library with C++ bindings for SBGN at https://github.com/sbgn/libsbgn
+* [pysbgn](https://github.com/matthiaskoenig/libsbgn-python) : python bindings for SBGN
 
 ## For developers
 * [[Developer_Page]]
 * [[Developer_Tutorial]]
 * [[Bug_Tracker_FAQ]]
-* [[Validation]] and [[ValidationRules]]
-* [[SchematronHowto]] How to use schematron
+* [[Validation]] & [[ValidationRules]] : SBGN validation
+* [[SchematronHowto]] : How to use schematron
 
-## Libraries
-TODO: directly link to the library pages, information should be contained there
-* [[LibSBGN]] 
-* pysbgn
-
-### Proposals & Development
+## Proposals & Development
 * [[PD_development]]
 * [[AF_development]]
 * [[Entity_Relationship_domains]]
@@ -28,6 +28,4 @@ TODO: directly link to the library pages, information should be contained there
 ## Editors
 * [[Editor-Meeting-Notes]] 
 * [[Elections]]
-
-## Votes
 * [[Documentation_votes]]
