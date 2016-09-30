@@ -2,20 +2,19 @@
 
 LibSBGN is the library for writing and reading [[SBGN-ML|SBGN_ML]], a XML-based file format dedicated to the description of SBGN maps.  
 
-**Source code**: https://github.com/sbgn/libsbgn
-
+**Source code**: https://github.com/sbgn/libsbgn  
 **Latest release**: https://github.com/sbgn/libsbgn/releases
 
 ## Features
 LibSBGN is a library that deals with SBGN maps. It currently supports:
 
 -   Reading / writing the [[SBGN-ML|SBGN_ML]] file format (XML-based format for description of SBGN maps)
--   Validation (of semantical and syntactical correctness) See [ValidationEntryPage](/LibSBGN/ValidationEntryPage "wikilink")
+-   [[Validation|Validation] of semantical and syntactical correctness
 -   Conversion to other formats such as SBML and BioPAX
 -   Support for Java and C++
 
 ## Current status
-LibSBGN and SBGN-ML are in development. See [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap "wikilink")
+LibSBGN and [[SBGN-ML|SBGN_ML]] are in development. See [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap "wikilink")
 
 Documentation
 =============
