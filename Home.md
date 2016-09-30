@@ -13,6 +13,10 @@ Libraries which support reading and writing of SBGN and SBGN-ML
 * [[LibSBGN]] : java library with C++ bindings for SBGN
 * [pysbgn](https://github.com/matthiaskoenig/libsbgn-python) : python library for SBGN
 
+## Software
+A list of software supporting SBGN is available from  
+http://sbgn.github.io/sbgn/software_support/
+
 ## For developers
 Information for tools and library developers
 * [[Developer Page|Developer_Page]] : General information for developers
