@@ -9,32 +9,23 @@ LibSBGN is the library for writing and reading [[SBGN-ML|SBGN_ML]], a XML-based 
 LibSBGN is a library that deals with SBGN maps. It currently supports:
 
 -   Reading / writing the [[SBGN-ML|SBGN_ML]] file format (XML-based format for description of SBGN maps)
--   [[Validation|Validation] of semantical and syntactical correctness
+-   [[Validation|Validation]] of semantical and syntactical correctness
 -   Conversion to other formats such as SBML and BioPAX
 -   Support for Java and C++
 
-## Current status
-LibSBGN and [[SBGN-ML|SBGN_ML]] are in development. See [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap "wikilink")
-
-Documentation
-=============
-
-General information
--------------------
-
+## Documentation
+### General
 -   [LibSBGN presentation](http://precedings.nature.com/documents/5304/version/1) at COMBINE 2010
 -   [LibSBGN poster](http://precedings.nature.com/documents/4967/version/1) presented at COMBINE 2010 and ISCB 2010
 -   [LibSBGN tutorial](http://libsbgn.sourceforge.net/SBGNML_Introduction.pdf) presented at [HARMONY 2011](http://www.co.mbine.org/events/HARMONY_2011)
 -   [LibSBGN status update](http://precedings.nature.com/documents/6373/version/1/) presented at [COMBINE 2011](http://co.mbine.org/events/COMBINE_2011)
 
-... for tool developers
------------------------
-
+### For tool developers
 -   [Developer Tutorial](/LibSBGN/Developer_Tutorial "wikilink") This is a tutorial for developers who want to add LibSBGN support to their tool.
 -   [Java API Docs](http://libsbgn.sourceforge.net/docs/)
 
-The LibSBGN Development Process
-===============================
+## LibSBGN Development Process
+LibSBGN and [[SBGN-ML|SBGN_ML]] are in development. See [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap "wikilink")
 
 We're currently defining the [exchange format](/LibSBGN/Exchange_Format "wikilink"). To see what was discussed in the past, see [OnlineMeetings\#Past Meetings](/LibSBGN/OnlineMeetings#Past_Meetings "wikilink") and the [mailing list](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn) hosted in the SBGN SourceForge project
 
@@ -55,8 +46,3 @@ Software Support
 ================
 
 LibSBGN is being adopted by a number of tools. For an up-to-date list, see [ClientTools](/LibSBGN/ClientTools). To see how these tools render SBGN-ML files, see our [render comparison](http://libsbgn.sourceforge.net/render_comparison/) page.
-
-Example Files
-=============
-
-Some example files created with LibSBGN can be found here: [SBGN-ML Example Files](/LibSBGN/SBGN-ML_Example_Files).
