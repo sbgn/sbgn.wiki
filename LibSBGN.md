@@ -1,7 +1,9 @@
 # LibSBGN library
 
 LibSBGN is the library for writing and reading [[SBGN-ML|SBGN_ML]], a XML-based file format dedicated to the description of SBGN maps.  
+
 **Source code**: https://github.com/sbgn/libsbgn
+
 **Latest release**: https://github.com/sbgn/libsbgn/releases
 
 ## Features
