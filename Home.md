@@ -1,7 +1,7 @@
 This wiki is for the development of the Systems Biology Graphical Notation (SBGN) and libSBGN (the SBGN API). 
 
 ## SBGN-ML Format
-* [[Exchange_Format]] : Description of SBGN-ML format and elements
+* [[SBML_ML]] : Description of SBGN-ML XML format
 * [[SBGN-ML_Example_Files]] : Example files
 * [[SBGN-ML_Extensions]] : Extension information
 * [[Nomenclature]] : General nomenclature using SBGN
