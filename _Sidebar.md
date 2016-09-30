@@ -11,7 +11,7 @@ Systems Biology Graphical Notation
 
 ###[[Editor Meeting Notes]]
 
-###[[libSBGN]]
+###[[LibSBGN]]
 
 ###[[Specification Development]]
 - [[Proposals]]
