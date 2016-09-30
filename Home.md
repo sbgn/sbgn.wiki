@@ -15,7 +15,7 @@ Libraries which support reading and writing of SBGN and SBGN-ML
 
 ## Software
 A list of software supporting SBGN is available from  
-http://sbgn.github.io/sbgn/software_support/
+http://sbgn.github.io/sbgn/software_support/  
 To see how tools render SBGN-ML files, see [render comparison](http://libsbgn.sourceforge.net/render_comparison/).
 
 ## For developers
