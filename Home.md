@@ -30,8 +30,8 @@ Information for tools and library developers
 Roadmap and development of SBGN and SBGN-ML
 * [[SBGN Roadmap|SBGN-ML_Roadmap]] : Roadmap for SBGN and SBGN-ML development
 * [[PD_development]]
-* [[AF_development]
-* [[ER_development]]]
+* [[AF_development]]
+* [[ER_development]]
 * [[Entity_Relationship_domains]]
 * [[SBOLv-support]]
 
