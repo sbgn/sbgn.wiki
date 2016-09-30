@@ -39,4 +39,3 @@ Roadmap and development of SBGN and SBGN-ML
 ## Editors
 * [[Editor-Meeting-Notes]] & [[OnlineMeetings]] : meetings
 * [[Elections]]
-* [[Documentation_votes]]
