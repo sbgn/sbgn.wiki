@@ -18,12 +18,12 @@ This wiki is for the development of the Systems Biology Graphical Notation (SBGN
 * [[Validation]]: Information about SBGN validation
 * [[SchematronHowto]] : How to use schematron
 
-## Proposals & Development
+## SBGN Development
+* [[SBGN Roadmap|SBGN-ML_Roadmap]] Roadmap for SBGN and SBGN-ML development
 * [[PD_development]]
 * [[AF_development]]
 * [[Entity_Relationship_domains]]
 * [[SBOLv-support]]
-* [[SBGN-ML_Roadmap]] Roadmap
 
 ## Editors
 * [[Editor-Meeting-Notes]] 
