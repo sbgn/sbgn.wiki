@@ -18,12 +18,12 @@ Information for tools and library developers
 * [[Developer_Page]]
 * [[Developer_Tutorial]]
 * [[Bug_Tracker_FAQ]]
-* [[Validation]]: Information about SBGN validation
+* [[Validation]] : Information about SBGN validation
 * [[SchematronHowto]] : How to use schematron
 
 ## SBGN Development
 Roadmap and development of SBGN and SBGN-ML
-* [[SBGN Roadmap|SBGN-ML_Roadmap]] Roadmap for SBGN and SBGN-ML development
+* [[SBGN Roadmap|SBGN-ML_Roadmap]] : Roadmap for SBGN and SBGN-ML development
 * [[PD_development]]
 * [[AF_development]]
 * [[Entity_Relationship_domains]]
