@@ -1,66 +1,62 @@
-This tutorial is intended for developers who want to read from or write to the SBGN-ML file format. Currently, LibSBGN handles reading, writing and validation of SBGN-ML files. Rendering and conversion to various formats is planned for the future.
+This tutorial is for developers who want to read or write the SBGN-ML file format using [[LibSBGN]].
 
-LibSBGN for Java developers
-===========================
-
-Preparation
------------
-
+# LibSBGN for Java developers
+## Preparation
 To use this tutorial, you'll need to obtain LibSBGN. There are three ways to do so:
 
-1.  Obtain a release from [here](https://github.com/sbgn/libsbgn/releases)
-2.  [[Developer_Tutorial_Ant]]: compile it from source (using Ant)
-3.  [[Developer_Tutorial_Eclipse]]: compile it from source (using Eclipse)
+1.  Obtain the latest release from https://github.com/sbgn/libsbgn/releases
+2.  [[Developer_Tutorial_Ant]]: compile LibSGBN from source using **Ant**
+3.  [[Developer_Tutorial_Eclipse]]: compile LibSBGN from source using **Eclipse**
 
-Reading SBGN-ML files in Java
------------------------------
+## Reading SBGN-ML files in Java
 
 Here follows a snippet of Java code that shows how to read an SBGN-ML file. This uses the file "adh.sbgn" as input file, which you can download here: [adh.sbgn](https://github.com/sbgn/libsbgn/raw/master/test-files/PD/adh.sbgn)
+```
+// our sbgn-ml file goes in "f"
+File f = new File ("../test-files/adh.sbgn");
 
-`// our sbgn-ml file goes in "f"`
-`File f = new File ("../test-files/adh.sbgn");`
-`               `
-`// Now read from "f" and put the result in "sbgn"`
-`Sbgn sbgn = SbgnUtil.readFromFile(f);`
-`// map is a container for the glyphs and arcs `
-`Map map = sbgn.getMap();`
-`// we can get a list of glyphs (nodes) in this map with getGlyph()`
-`for (Glyph g : map.getGlyph())`
-`{`
-`   // print the sbgn class of this glyph`
-`   System.out.print (" Glyph with class " + g.getId());`
-`           `
-`   // if there is a label, print it as well`
-`   if (g.getLabel() != null)`
-`       System.out.println (", and label " + g.getLabel().getText());`
-`   else`
-`       System.out.println (", without label");`
-`}`
-`// we can get a list of arcs (edges) in this map with getArc()`
-`for (Arc a : map.getArc())`
-`{`
-`   // print the class of this arc`
-`   System.out.println (" Arc with class " + a.getClazz());`
-`}`
-
+// Now read from "f" and put the result in "sbgn"
+Sbgn sbgn = SbgnUtil.readFromFile(f);
+// map is a container for the glyphs and arcs
+Map map = sbgn.getMap();
+// we can get a list of glyphs (nodes) in this map with getGlyph()
+for (Glyph g : map.getGlyph())
+{`
+   // print the sbgn class of this glyph
+   System.out.print (" Glyph with class " + g.getId());
+           `
+   // if there is a label, print it as well
+   if (g.getLabel() != null)
+       System.out.println (", and label " + g.getLabel().getText());
+   else
+       System.out.println (", without label");
+}
+// we can get a list of arcs (edges) in this map with getArc()
+for (Arc a : map.getArc())
+{
+   // print the class of this arc
+   System.out.println (" Arc with class " + a.getClazz());
+}
+```
 (See [ReadExample.java](https://github.com/sbgn/libsbgn/blob/master/org.sbgn/examples/org/sbgn/ReadExample.java))
 
 This will produce the following output:
-
-`Begin of Map`
-` Glyph with class glyph1, and label Ethanol`
-` Glyph with class glyph_ethanal, and label Ethanal`
-` Glyph with class glyph_adh1, and label ADH1`
-` Glyph with class glyph_h, and label H+`
-` Glyph with class glyph_nad, and label NAD+`
-` Glyph with class glyph_nadh, and label NADH`
-` Glyph with class pn1, without label`
-` Arc with class consumption`
-` Arc with class production`
-` Arc with class catalysis`
-` Arc with class production`
-` Arc with class production`
-` Arc with class consumption`
+```
+Begin of Map
+ Glyph with class glyph1, and label Ethanol
+ Glyph with class glyph_ethanal, and label Ethanal
+ Glyph with class glyph_adh1, and label ADH1
+ Glyph with class glyph_h, and label H+
+ Glyph with class glyph_nad, and label NAD+
+ Glyph with class glyph_nadh, and label NADH
+ Glyph with class pn1, without label
+ Arc with class consumption
+ Arc with class production
+ Arc with class catalysis
+ Arc with class production
+ Arc with class production
+ Arc with class consumption
+```
 
 Writing SBGN-ML files in Java
 -----------------------------
