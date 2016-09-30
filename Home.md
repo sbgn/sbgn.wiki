@@ -8,8 +8,8 @@ This wiki is for the development of the Systems Biology Graphical Notation (SBGN
 * [[Release_Notes]] : Specification release notes
 
 ## Libraries
-* [[LibSBGN]] : java library with C++ bindings for SBGN at https://github.com/sbgn/libsbgn
-* [pysbgn](https://github.com/matthiaskoenig/libsbgn-python) : python bindings for SBGN
+* [[LibSBGN]] : java library with C++ bindings for SBGN
+* [pysbgn](https://github.com/matthiaskoenig/libsbgn-python) : python library for SBGN
 
 ## For developers
 * [[Developer_Page]]
