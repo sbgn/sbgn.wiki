@@ -15,8 +15,8 @@ Libraries which support reading and writing of SBGN and SBGN-ML
 
 ## For developers
 Information for tools and library developers
-* [[Developer_Page]]
-* [[Developer_Tutorial]]
+* [[Developer Page|Developer_Page]] : General information for developers
+* [[Developer Tutorial|Developer_Tutorial]] : Tutorial to implement tools support for SBGN
 * [[Bug_Tracker_FAQ]]
 * [[Validation]] : Information about SBGN validation
 * [[SchematronHowto]] : How to use schematron
