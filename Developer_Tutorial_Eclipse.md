@@ -1,3 +1,5 @@
+**TODO: Outdated, this must be updated to the new github repository**
+
 This tutorial describes in 3 steps how to build the LibSBGN java classes and/or the LibSBGN jar using Eclipse.
 
 Preparation
