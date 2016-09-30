@@ -30,7 +30,7 @@ LibSBGN is being adopted by a number of tools. A list of software supporting SBG
 http://sbgn.github.io/sbgn/software_support/.
 
 ## SBGN Development Process
-Implementation plan: [[SBGN-ML Roadmap|SBGN-ML_Roadmap]]
+Implementation plan: [[SBGN Roadmap|SBGN-ML_Roadmap]]
 
 The development of LibSBGN is managed via:
 * [github repository](https://github.com/sbgn/libsbgn)
@@ -38,5 +38,4 @@ The development of LibSBGN is managed via:
 * [mailing list](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn)
 
 Discussions and online meetings are available via:
-* [OnlineMeetings\#Past Meetings](/LibSBGN/OnlineMeetings#Past_Meetings "wikilink")
-* [mailing list](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn)
+* [[OnlineMeetings]] and [[Editor Meeting Notes]]
