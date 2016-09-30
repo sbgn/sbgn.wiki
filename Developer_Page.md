@@ -3,6 +3,24 @@ title: Developer Page
 permalink: /Developer_Page/
 ---
 
+## SBGN Development Process
+LibSBGN and [[SBGN-ML|SBGN_ML]] are in development. See [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap "wikilink")
+
+We're currently defining the [exchange format](/LibSBGN/Exchange_Format "wikilink"). To see what was discussed in the past, see [OnlineMeetings\#Past Meetings](/LibSBGN/OnlineMeetings#Past_Meetings "wikilink") and the [mailing list](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn) hosted in the SBGN SourceForge project
+
+We hold semi-monthly online meetings. For information about past and future meetings, see: [OnlineMeetings](/LibSBGN/OnlineMeetings). For the latest information about upcoming meetings, please contact the mailing list. We also have live discussions bi-annually at [COMBINE and HARMONY](http://co.mbine.org/events):
+
+-   [COMBINE 2012](http://co.mbine.org/events/COMBINE_2012)
+-   [HARMONY 2012](http://www.co.mbine.org/events/HARMONY_2012)
+
+Implementation plan: [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap)
+
+The development of LibSBGN is articulated around a number of online tools (mostly hosted on SourceForge):
+
+-   the [svn repository](https://sourceforge.net/scm/?type=svn&group_id=318225)
+-   the [bug tracker](https://sourceforge.net/tracker/?group_id=318225&atid=1338219) (See also: [bug tracker FAQ](/LibSBGN/Bug_Tracker_FAQ))
+-   the [mailing list](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn)
+
 Staying up to date
 ------------------
 
