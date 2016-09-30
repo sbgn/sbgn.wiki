@@ -1,32 +1,22 @@
-Download
---------
+# LibSBGN library
 
-Please also see the [Release Notes](/LibSBGN/Release_Notes)
+LibSBGN is the library for writing and reading [[SBGN-ML|SBGN_ML]], a XML-based file format dedicated to the description of SBGN maps.  
+Source code and additional information are available at
+https://github.com/sbgn/libsbgn
 
--   [libsbgn-milestone2.zip](http://sourceforge.net/projects/libsbgn/files/libsbgn-milestone2.zip/download)
--   [libsbgn-milestone2.tar.gz](http://sourceforge.net/projects/libsbgn/files/libsbgn-milestone2.tar.gz/download)
+The latest LibSBGN releases can be downloaded here 
+https://github.com/sbgn/libsbgn/releases
 
-The SBGN-ML format
-------------------
+## Features
+LibSBGN is a library that deals with SBGN maps. It currently supports:
 
-SBGN-ML is an XML-based file format dedicated to the description of SBGN maps.
-
-For more information, refer to the page dedicated to this [exchange format](/LibSBGN/Exchange_Format "wikilink").
-
-The LibSBGN library
--------------------
-
-LibSBGN is a library that deals with [SBGN maps](/Home). It features:
-
--   Reading / writing the SBGN-ML file format
+-   Reading / writing the [[SBGN-ML|SBGN_ML]] file format (XML-based format for description of SBGN maps)
 -   Validation (of semantical and syntactical correctness) See [ValidationEntryPage](/LibSBGN/ValidationEntryPage "wikilink")
 -   Conversion to other formats such as SBML and BioPAX
--   Support for at least Java and C++
+-   Support for Java and C++
 
-Current status
---------------
-
-LibSBGN and SBGN-ML are still in development. See [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap "wikilink")
+## Current status
+LibSBGN and SBGN-ML are in development. See [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap "wikilink")
 
 Documentation
 =============
