@@ -25,6 +25,10 @@ LibSBGN is a library that deals with SBGN maps. It currently supports:
 * [[Developer Tutorial|Developer_Tutorial]] : Tutorial for developers who want to add LibSBGN support to their tool.
 * [Java API Docs](http://libsbgn.sourceforge.net/docs/)
 
+## Software Support
+LibSBGN is being adopted by a number of tools. For an up-to-date list, see [ClientTools](/LibSBGN/ClientTools). To see how these tools render SBGN-ML files, see our [render comparison](http://libsbgn.sourceforge.net/render_comparison/) page.
+
+
 ## LibSBGN Development Process
 LibSBGN and [[SBGN-ML|SBGN_ML]] are in development. See [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap "wikilink")
 
@@ -43,7 +47,3 @@ The development of LibSBGN is articulated around a number of online tools (mostl
 -   the [bug tracker](https://sourceforge.net/tracker/?group_id=318225&atid=1338219) (See also: [bug tracker FAQ](/LibSBGN/Bug_Tracker_FAQ))
 -   the [mailing list](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn)
 
-Software Support
-================
-
-LibSBGN is being adopted by a number of tools. For an up-to-date list, see [ClientTools](/LibSBGN/ClientTools). To see how these tools render SBGN-ML files, see our [render comparison](http://libsbgn.sourceforge.net/render_comparison/) page.
