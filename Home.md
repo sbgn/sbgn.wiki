@@ -15,7 +15,7 @@ This wiki is for the development of the Systems Biology Graphical Notation (SBGN
 * [[Developer_Page]]
 * [[Developer_Tutorial]]
 * [[Bug_Tracker_FAQ]]
-* [[Validation]] & [[ValidationRules]] : SBGN validation
+* [[Validation]]: Information about SBGN validation
 * [[SchematronHowto]] : How to use schematron
 
 ## Proposals & Development
