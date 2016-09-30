@@ -11,7 +11,7 @@ To use this tutorial, you'll need to obtain LibSBGN. There are three ways to do 
 ## Reading SBGN-ML files in Java
 
 Here follows a snippet of Java code that shows how to read an SBGN-ML file. This uses the file "adh.sbgn" as input file, which you can download here: [adh.sbgn](https://github.com/sbgn/libsbgn/raw/master/test-files/PD/adh.sbgn)
-```
+```{Java}
 // our sbgn-ml file goes in "f"
 File f = new File ("../test-files/adh.sbgn");
 
@@ -21,7 +21,7 @@ Sbgn sbgn = SbgnUtil.readFromFile(f);
 Map map = sbgn.getMap();
 // we can get a list of glyphs (nodes) in this map with getGlyph()
 for (Glyph g : map.getGlyph())
-{`
+{
    // print the sbgn class of this glyph
    System.out.print (" Glyph with class " + g.getId());
            `
