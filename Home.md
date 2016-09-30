@@ -35,6 +35,6 @@ Roadmap and development of SBGN and SBGN-ML
 * [[SBOLv-support]]
 
 ## Editors
-* [[Editor-Meeting-Notes]] 
+* [[Editor-Meeting-Notes]] & [[OnlineMeetings]] : meetings
 * [[Elections]]
 * [[Documentation_votes]]
