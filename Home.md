@@ -1,6 +1,7 @@
-This wiki is for the development of the Systems Biology Graphical Notation (SBGN) and libSBGN (the SBGN API). 
+This wiki is for the development of the Systems Biology Graphical Notation (SBGN) and LibSBGN. 
 
 ## SBGN-ML Format
+XML exchange format for SBGN
 * [[SBGN-ML|SBGN_ML]] : Description of SBGN-ML XML format
 * [[SBGN-ML Extension|SBGN-ML_Extensions]] : Extension information in SBGN-ML
 * [[SBGN-ML Examples|SBGN-ML_Example_Files]] : Example files
@@ -8,10 +9,12 @@ This wiki is for the development of the Systems Biology Graphical Notation (SBGN
 * [[Release_Notes]] : Specification release notes
 
 ## Libraries
+Libraries which support reading and writing of SBGN and SBGN-ML
 * [[LibSBGN]] : java library with C++ bindings for SBGN
 * [pysbgn](https://github.com/matthiaskoenig/libsbgn-python) : python library for SBGN
 
 ## For developers
+Information for tools and library developers
 * [[Developer_Page]]
 * [[Developer_Tutorial]]
 * [[Bug_Tracker_FAQ]]
@@ -19,6 +22,7 @@ This wiki is for the development of the Systems Biology Graphical Notation (SBGN
 * [[SchematronHowto]] : How to use schematron
 
 ## SBGN Development
+Roadmap and development of SBGN and SBGN-ML
 * [[SBGN Roadmap|SBGN-ML_Roadmap]] Roadmap for SBGN and SBGN-ML development
 * [[PD_development]]
 * [[AF_development]]
