@@ -4,9 +4,9 @@ This tutorial is for developers who want to read or write the SBGN-ML file forma
 ## Preparation
 To use this tutorial, you'll need to obtain LibSBGN. There are three ways to do so:
 
-1.  Obtain the latest release from https://github.com/sbgn/libsbgn/releases
-2.  [[Developer_Tutorial_Ant]]: compile LibSGBN from source using **Ant**
-3.  [[Developer_Tutorial_Eclipse]]: compile LibSBGN from source using **Eclipse**
+1.  Obtain release from https://github.com/sbgn/libsbgn/releases
+2.  Compile LibSGBN from source using **Ant** https://github.com/sbgn/libsbgn/blob/master/README.md 
+3.  Compile LibSBGN from source using **Eclipse** [[Developer_Tutorial_Eclipse]]
 
 ## Reading SBGN-ML files in Java
 
