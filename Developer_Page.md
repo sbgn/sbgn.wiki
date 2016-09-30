@@ -13,7 +13,7 @@ We hold semi-monthly online meetings. For information about past and future meet
 -   [COMBINE 2012](http://co.mbine.org/events/COMBINE_2012)
 -   [HARMONY 2012](http://www.co.mbine.org/events/HARMONY_2012)
 
-Implementation plan: [SBGN-ML_Roadmap](/LibSBGN/SBGN-ML_Roadmap)
+Implementation plan: [[SBGN-ML Roadmap|SBGN-ML_Roadmap]]
 
 The development of LibSBGN is articulated around a number of online tools (mostly hosted on SourceForge):
 
