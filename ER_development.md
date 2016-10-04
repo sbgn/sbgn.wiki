@@ -3,11 +3,11 @@ Survey on clarification of the "outcome"
 
 In SBGN Entity Relationships L1V1, an "outcome", visualised by a black disc, represents the truth of a statement, such an interaction or a variable assignmment. One can then use the outcome as an interactor, or as the source of an influence. Over the past few years, we have discussed much of the meaning of the outcome. Such discussions can be found at:
 
-<http://sbgn.org/Events/SBGN-6/SBGN_languages_breakout_topics#Differentiating_continuant_and_occurrent_entities>
+[SBGN-6 Breakouts - Differentiating continuant and occurrent entities](SBGN-6-Breakout-Topics#differentiating-continuant-and-occurrent-entities)
 
-<https://utils.its.caltech.edu/pipermail/sbgn-discuss/2011-February/000475.html>
+<https://lists.caltech.edu/pipermail/sbgn-discuss/2011-February/000475.html>
 
-<https://utils.its.caltech.edu/pipermail/sbgn-discuss/2011-April/000578.html>
+<https://lists.caltech.edu/pipermail/sbgn-discuss/2011-April/000578.html>
 
 Prior to HARMONY 2011, the outcome was interpreted by some as the result of the statement (e.g. a complex created by an interaction) or the statement itself becoming true (e.g. the interaction itself). SBGN aiming to be unambiguously interpreted, this was an unsatisfactory situation. During HARMONY 2011, the discussion led to the conclusion that for most people (not all since the specification is fuzzy on this point), the outcome
 
@@ -79,20 +79,20 @@ Different approaches have been proposed so far, in particular the nesting and th
 
 Kurt Kohn proposed a comprehensive proposal to encode structures using subdivisions.
 
--   [detailed proposal](/media:Proposal-FineStructure.doc "wikilink") to represent internal structures of entities.
+-   [detailed proposal](uploads/Proposal-FineStructure.doc) to represent internal structures of entities.
 -   [map of p53](uploads/P53-structure.pdf)
--   [explanation of the map](/media:P53-structure-description.doc "wikilink")
+-   [explanation of the map](uploads/P53-structure-description.doc)
 
 ### Proposal by Michael Blinov
 
 A proposal for hierarchical nesting of entities. It provides a description of domains, sites and individual atoms of biomolecules. The proposal is designed to cover all the requirements and capabilities of subdivision proposal of MIM group. The proposal is consistent with rule-based description used in BioNetGen software and it is expected to be consistent with SBML level 3 extension describing multi-state multi-component species.
 
--   [Proposal (pdf)](/media:SBGN-hierarchical-blinov.pdf "wikilink") to represent internal structures of entities usinh hierarchical nesting.
--   [MS Word file](/media:SBGN-hierarchical-blinov.doc "wikilink").
--   [Inkscape file](/media:SBGN-hierarchical-blinov.svg "wikilink") with all pictures used in the proposal.
+-   [Proposal (pdf)](uploads/SBGN-hierarchical-blinov.pdf) to represent internal structures of entities usinh hierarchical nesting.
+-   [MS Word file](uploads/SBGN-hierarchical-blinov.doc).
+-   [Inkscape file](uploads/SBGN-hierarchical-blinov.svg) with all pictures used in the proposal.
 
-Chylek et al. published a paper on "Guidelines for visualizing and annotating rule-based models" (http://www.ncbi.nlm.nih.gov/pubmed/21647530) describing a human-readable (vs machine-readable, as the main focus of SBGN efforts) way to describe rule-based models. This approach can be restricted to the SBGN domain to describe multi-component multi-state features, as illustrated in [this figure (pdf)](/media:Chylek2011.pdf "wikilink")
+Chylek et al. published a paper on "Guidelines for visualizing and annotating rule-based models" (http://www.ncbi.nlm.nih.gov/pubmed/21647530) describing a human-readable (vs machine-readable, as the main focus of SBGN efforts) way to describe rule-based models. This approach can be restricted to the SBGN domain to describe multi-component multi-state features, as illustrated in [this figure (pdf)](uploads/Chylek2011.pdf)
 
 ### Current state of discussion
 
-[Minutes of the discussion at SBGN 5 in Stanford](/Entity_Relationship_domains "wikilink")
+[Minutes of the discussion at SBGN 5 in Stanford](Entity_Relationship_domains)
