@@ -34,7 +34,7 @@ Implementation plan: [[SBGN-ML Roadmap|SBGN-ML_Roadmap]]
 
 The development of LibSBGN is managed via:
 * [GitHub repository](https://github.com/sbgn/libsbgn)
-* [issue tracker](https://github.com/sbgn/libsbgn/issues) (See also: [bug tracker FAQ](/LibSBGN/Bug_Tracker_FAQ))
+* [issue tracker](https://github.com/sbgn/libsbgn/issues) (See also: [Bug Tracker FAQ](/LibSBGN/Bug_Tracker_FAQ))
 * [mailing list](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn)
 
 Discussions and online meetings are available via:
