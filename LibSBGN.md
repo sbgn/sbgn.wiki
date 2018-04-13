@@ -33,7 +33,7 @@ http://sbgn.github.io/sbgn/software_support/.
 Implementation plan: [[SBGN-ML Roadmap|SBGN-ML_Roadmap]]
 
 The development of LibSBGN is managed via:
-* [github repository](https://github.com/sbgn/libsbgn)
+* [GitHub repository](https://github.com/sbgn/libsbgn)
 * [issue tracker](https://github.com/sbgn/libsbgn/issues) (See also: [bug tracker FAQ](/LibSBGN/Bug_Tracker_FAQ))
 * [mailing list](https://sourceforge.net/mailarchive/forum.php?forum_name=sbgn-libsbgn)
 
