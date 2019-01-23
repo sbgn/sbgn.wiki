@@ -23,7 +23,7 @@ Extension
 
 Version: available from SBGN-ML milestone 2.
 
-The [extension](http://libsbgn.sourceforge.net/sbgn.doc/http___sbgn.org_libsbgn_0.2/complexType/SBGNBase.extension.html) element can be used by tool developers as a generic extension mechanism. See [SBGN-ML Extensions](/LibSBGN/SBGN-ML_Extensions "wikilink") for details
+The [extension](http://libsbgn.sourceforge.net/sbgn.doc/http___sbgn.org_libsbgn_0.2/complexType/SBGNBase.extension.html) element can be used by tool developers as a generic extension mechanism. See [SBGN-ML Extensions](https://github.com/sbgn/sbgn/wiki/SBGN-ML_Extensions) for details
 
 PointAttributes attribute group
 -------------------------------
