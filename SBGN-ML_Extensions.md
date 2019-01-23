@@ -23,7 +23,7 @@ Here is an example of what an extension looks like in XML:
            </extension>
            ...
 ```
--   Complete sample sbgn-ml that uses extensions to store color gradients: http://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/test-files/PD/neuronal_muscle_signalling_color.sbgn
+-   Complete sample sbgn-ml that uses extensions to store color gradients: https://github.com/sbgn/libsbgn/blob/master/test-files/PD/neuronal_muscle_signalling_color.sbgn
 -   For more information about this format see the renderInformation description here: http://sbml.org/Community/Wiki/SBML_Level_3_Proposals/Rendering
 
 Java
@@ -111,4 +111,4 @@ elt.setAttribute(name, value);
 
 ext.getAny().add(elt);
 ```
--   Complete code demo in Java: https://libsbgn.svn.sourceforge.net/svnroot/libsbgn/trunk/org.sbgn/test/org/sbgn/ExtensionDemo.java
+-   Complete code demo in Java: https://github.com/sbgn/libsbgn/blob/master/org.sbgn/test/org/sbgn/ExtensionDemo.java
