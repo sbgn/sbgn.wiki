@@ -1,12 +1,12 @@
 # SBGN-ML (XML Exchange Format)
 The XML implementation of SBGN is known as SBGN-ML.
 
-The current version (namespace **http://sbgn.org/libsbgn/0.2**) covers all three languages (PD, ER and AF). Please refer also to the documentation that is auto-generated from the XSD: <http://libsbgn.sourceforge.net/sbgn.doc/>
+The current version (namespace **http:<span></span>//sbgn.org/libsbgn/0.2**) covers all three languages (PD, ER and AF). Please refer also to the documentation that is auto-generated from the XSD: <http://libsbgn.sourceforge.net/sbgn.doc/>
 
 Namespaces
 ==========
 
-The XML namespace is used to distinguish versions of SBGN-ML. All element of Milestone 1 SBGN-ML have namespace **http://sbgn.org/libsbgn/pd/0.1** All element of Milestone 2 SBGN-ML have namespace **http://sbgn.org/libsbgn/0.2**. The namespace only goes for elements; attributes are in default (=undefined) namespace.
+The XML namespace is used to distinguish versions of SBGN-ML. All element of Milestone 1 SBGN-ML have namespace **http:<span></span>//sbgn.org/libsbgn/pd/0.1** All element of Milestone 2 SBGN-ML have namespace **http:<span></span>//sbgn.org/libsbgn/0.2**. The namespace only goes for elements; attributes are in default (=undefined) namespace.
 
 Common types and elements
 =========================
