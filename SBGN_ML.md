@@ -474,4 +474,4 @@ An **arcgroup** can have multiple **arcs**. They are all assumed to form a singl
 (Pre)History
 ============
 
-For an older version of this page, see [Exchange Format (as discussed around SBGN5.5)](/LibSBGN/Exchange_Format_(as_discussed_around_SBGN5.5) "wikilink")
+For an older version of this page, see [Exchange Format (as discussed around SBGN5.5)](https://github.com/sbgn/sbgn/wiki/SBGN5.5_LibSBGN_Minutes)
